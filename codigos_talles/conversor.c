@@ -1,11 +1,39 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <dirent.h>
 
+
+char* achararquivo()
+{
+    
+    static char nome_arquivo[255];
+    char *caminho = ".";
+    DIR *d = opendir(caminho);
+    struct dirent *entrada;
+    while ((entrada = readdir(d))!=NULL){
+        char *nome = entrada->d_name;
+        size_t len = strlen(nome);    
+
+        if(len>4 && strcmp(nome+len-4,".pdf")==0)
+        {
+            strcpy(nome_arquivo,nome);
+            break;
+        }
+        
+    }
+    closedir(d);
+    return nome_arquivo;
+    
+    
+    
+}
 #define NOME_TXT_TEMPORARIO "temp_saida1.txt"
 
 int main() {
-    char *pdf_entrada = "pdfteste.pdf"; // PDF que queremos ler
+    char nomearquivo[256]; 
+    strcpy(nomearquivo, achararquivo());
+    char *pdf_entrada = nomearquivo; // PDF que queremos ler
     char comando[2000];
 
     // --- PARTE 1: Converter usando system() ---
