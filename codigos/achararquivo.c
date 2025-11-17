@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <dirent.h> //biblioteca com as funções de analise de pastas 
-#include <string.h>//
+#include <string.h>
 
 char* achararquivo()
 {
