@@ -12,7 +12,7 @@ int main() {
     strcpy(nomearquivo, achararquivo());
     char *pdf_entrada = nomearquivo; // PDF que queremos ler
     char comando[2000];
-
+    
     // --- PARTE 1: Converter usando system() ---
    
     snprintf(comando, sizeof(comando), "pdftotext \"%s\" \"%s\"", pdf_entrada, NOME_TXT_TEMPORARIO);
