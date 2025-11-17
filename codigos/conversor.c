@@ -24,26 +24,5 @@ int main() {
     }
     printf("PDF convertido para %s com sucesso.\n", NOME_TXT_TEMPORARIO);
 
-    // --- PARTE 2: Ler o .txt que acabamos de criar ---
-   
-    FILE *arquivo_txt = fopen(NOME_TXT_TEMPORARIO, "r");
-    if (arquivo_txt == NULL) {
-        fprintf(stderr, "Erro ao abrir o arquivo %s.\n", NOME_TXT_TEMPORARIO);
-        return 1;
-    }
-
-    printf("--- Conteúdo do arquivo de texto ---\n");
-    char linha[1000000];
-    while (fgets(linha, sizeof(linha), arquivo_txt) != NULL) {
-        // Agora o texto está na variável 'linha'
-        printf("%s", linha);
-    }
-    printf("--- Fim do conteúdo ---\n");
-
-    // --- PARTE 3: Limpeza ---
-    fclose(arquivo_txt);
-   
-    // remove(NOME_TXT_TEMPORARIO); // Descomente esta linha se quiser apagar o .txt no final
-   
     return 0;
 }
