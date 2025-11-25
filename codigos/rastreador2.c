@@ -28,13 +28,22 @@ typedef struct {
     char endereco[300];
     char coordenadas[100];
     char valor_total[100];
+    char valor_do_terreno[100];
+    char valor_da_edificacao[100];
+    char valor_benfeitorias[100];
     char area_terreno[100];
     char area_construida[100];
     char estado_conservacao[100];
+    char criterio_avaliacao[200];
+    char metodo_avaliacao[200];
+    char data_laudo[50];
+    char numero_laudo[50];
     // No futuro, você pode adicionar facilmente:
     // char proprietario[200];
     // char dado_que_quiser[200];
 } DadosLaudo;
+
+int strstr2(char *linha, char *termo_busca);
 
 int main(void){
 
@@ -51,13 +60,20 @@ int main(void){
     // Inicializa a struct com strings vazias
     memset(&laudo, 0, sizeof(DadosLaudo));
 
-    // Flags de contexto              // Variáveis para controlar o que estamos buscando
-    int contexto_localizacao = 0;     int flag_localizacao_encontrada = 0;
-    int contexto_coordenadas = 0;     int flag_coordenadas_encontradas = 0;
-    int contexto_valor = 0;           int flag_valor_encontrado = 0;
-    int contexto_area_terreno = 0;    int flag_area_terreno_encontrada = 0;
-    int contexto_area_construida = 0; int flag_area_construida_encontrada = 0;
-    int contexto_conservacao = 0;     int flag_conservacao_encontrada = 0;
+    // Flags de contexto                                // Flags só pra dizer que encontrou e ñ precisa procurar mais
+    int contexto_localizacao = 0;                       int flag_localizacao_encontrada = 0;
+    int contexto_coordenadas = 0;                       int flag_coordenadas_encontradas = 0;
+    int contexto_valor = 0;                             int flag_valor_encontrado = 0;
+    int contexto_valor_terreno = 0;                     int flag_valor_terreno_encontrado = 0;          int counter_valor_terreno = 0; // Pra pular o primeiro "Cálculo do valor do terreno"
+    int contexto_valor_edificacao = 0;                  int flag_valor_construcao_edificacao = 0;       int counter_valor_edificacao = 0; // Pra pular o primeiro "Cálculo do valor da edificação"
+    int contexto_valor_benfeitorias = 0;                int flag_valor_benfeitorias_encontrado = 0;     int counter_valor_benfeitorias = 0; 
+    int contexto_area_terreno = 0;                      int flag_area_terreno_encontrada = 0;
+    int contexto_area_construida = 0;                   int flag_area_construida_encontrada = 0;
+    int contexto_conservacao = 0;                       int flag_conservacao_encontrada = 0;
+    int contexto_criterio_avaliacao = 0;                int flag_criterio_avaliacao_encontrado = 0;
+    int contexto_metodo_avaliacao = 0;                  int flag_metodo_avaliacao_encontrado = 0;
+    int contexto_data_laudo = 0;                        int flag_data_laudo_encontrada = 0;
+    int contexto_numero_laudo = 0;                      int flag_numero_laudo_encontrado = 0;
 
     char linha[1000];
     char linha_original[1000]; // Vamos guardar a original pq o C não suporta bem acentos
@@ -93,6 +109,27 @@ int main(void){
             contexto_valor = 1;
         }
 
+        if (strstr(linha, "lculo do valor do terreno") != NULL || strstr(linha, "lculo valor do terreno") != NULL) {
+            counter_valor_terreno++;
+            if (counter_valor_terreno > 1) {
+                contexto_valor_terreno = 1;
+            }
+        }
+
+        if (strstr(linha, "lculo do valor da edifica") != NULL || strstr(linha, "lculo valor da edifica") != NULL) {
+            counter_valor_edificacao++;
+            if (counter_valor_edificacao > 1) {
+                contexto_valor_edificacao = 1;
+            }
+        }
+
+        if (strstr(linha, "lculo do valor das benfeitorias") != NULL || strstr(linha, "lculo valor das benfeitorias") != NULL || strstr(linha, "lculo do valor da benfeitoria") != NULL || strstr(linha, "lculo valor da benfeitoria") != NULL || strstr(linha, "lculo das benfeitorias") != NULL || strstr(linha, "lculo da benfeitoria") != NULL) {
+            counter_valor_benfeitorias++;
+            if (counter_valor_benfeitorias > 1) {
+                contexto_valor_benfeitorias = 1;
+            }
+        }
+
         if (strstr(linha, "rea do terreno") != NULL) {
             contexto_area_terreno = 1;
         }
@@ -103,6 +140,22 @@ int main(void){
 
         if (strstr(linha, "estado de conserva") != NULL) {
             contexto_conservacao = 1;
+        }
+
+        if (strstr2(linha, "crit#rio")) {
+            contexto_criterio_avaliacao = 1;
+        }
+
+        if (strstr2(linha, "m#todo") || strstr(linha, "metodologia")) {
+            contexto_metodo_avaliacao = 1;
+        }
+
+        if (strstr(linha, "data do laudo") != NULL || strstr(linha, "data da avalia") != NULL || strstr(linha, "data da vistoria") != NULL) {
+            contexto_data_laudo = 1;
+        }
+
+        if (strstr(linha, "mero do laudo") != NULL || strstr(linha, "nº") != NULL) {
+            contexto_numero_laudo = 1;
         }
 
         // Agora, dentro de cada contexto, vamos buscar as informações específicas
@@ -131,6 +184,14 @@ int main(void){
                 flag_valor_encontrado = 1;
             }
         }
+
+        if (contexto_valor_terreno == 1 && flag_valor_terreno_encontrado == 0) {
+            if (strstr(linha, "r$") != NULL) {
+                strcpy(laudo.valor_do_terreno, linha_original);
+                contexto_valor_terreno = 0;
+                flag_valor_terreno_encontrado = 1;
+            }
+        }
     
 
         if (contexto_area_terreno == 1 && flag_area_terreno_encontrada == 0) {
@@ -156,6 +217,39 @@ int main(void){
                 flag_conservacao_encontrada = 1;
             }
         }
+
+        if (contexto_criterio_avaliacao == 1 && flag_criterio_avaliacao_encontrado == 0) {
+            if (strstr(linha, "heidecke") != NULL) {
+                strcpy(laudo.criterio_avaliacao, linha_original);
+                contexto_criterio_avaliacao = 0;
+                flag_criterio_avaliacao_encontrado = 1;
+            }
+        }
+
+        if (contexto_metodo_avaliacao == 1 && flag_metodo_avaliacao_encontrado == 0) {
+            if (strstr(linha, "comparativo") != NULL || strstr(linha, "evolutivo") != NULL) {
+                strcpy(laudo.metodo_avaliacao, linha_original);
+                contexto_metodo_avaliacao = 0;
+                flag_metodo_avaliacao_encontrado = 1;
+            }
+        }
+
+        if (contexto_data_laudo == 1 && flag_data_laudo_encontrada == 0) {
+            if (strstr(linha, "/") != NULL && !(strstr(linha, "-") != NULL)) {
+                strcpy(laudo.data_laudo, linha_original);
+                contexto_data_laudo = 0;
+                flag_data_laudo_encontrada = 1;
+            }
+        }
+
+        if (contexto_numero_laudo == 1 && flag_numero_laudo_encontrado == 0) {
+            if (strstr(linha, "/") != NULL && strstr(linha, "-") != NULL) {
+                strcpy(laudo.numero_laudo, linha_original);
+                contexto_numero_laudo = 0;
+                flag_numero_laudo_encontrado = 1;
+            }
+        }
+
     }
     fclose(arquivo);
 
@@ -168,9 +262,52 @@ int main(void){
     printf("ÁREA TERRENO..: %s\n", laudo.area_terreno);
     printf("ÁREA CONSTRUÍDA: %s\n", laudo.area_construida);
     printf("ESTADO DE CONSERVAÇÃO: %s\n", laudo.estado_conservacao);
+    printf("CRITÉRIO DE AVALIAÇÃO: %s\n", laudo.criterio_avaliacao);
+    printf("MÉTODO DE AVALIAÇÃO: %s\n", laudo.metodo_avaliacao);
+    printf("DATA DO LAUDO: %s\n", laudo.data_laudo);
+    printf("NÚMERO DO LAUDO: %s\n", laudo.numero_laudo);
     
     // Quando tiver pronto o programa vai salvar esses dados da struct em um arquivo txt
     // fprintf(novo_arquivo, "%s;%s;%s\n", laudo.endereco, laudo.coordenadas, laudo.valor_total);
 
+    return 0;
+}
+
+int strstr2(char *linha, char *termo_busca) {
+    char *separador = strchr(termo_busca, '#');
+
+    if (separador == NULL) {
+        // Busca normal
+        return (strstr(linha, termo_busca) != NULL);
+    } 
+    else {
+        // --- MODO COMPOSTO ---
+        int tam_parte1 = separador - termo_busca;
+        
+        char parte1[50];
+        char parte2[50];
+
+        // Copia e fecha a string parte 1
+        strncpy(parte1, termo_busca, tam_parte1);
+        parte1[tam_parte1] = '\0';
+
+        // Copia a parte 2 (pula o #)
+        strcpy(parte2, separador + 1);
+
+        // 1. Acha a primeira parte
+        char *ptr_inicio = strstr(linha, parte1);
+
+        if (ptr_inicio == NULL) {
+            return 0; 
+        }
+
+        // 2. Acha a segunda parte
+        // O PULO DO GATO: ptr_inicio + tam_parte1
+        // Isso faz o ponteiro pular a palavra "crit" e começar a buscar
+        // EXATAMENTE no lixo, garantindo que não pegue nada repetido pra trás.
+        if (strstr(ptr_inicio + tam_parte1, parte2) != NULL) {
+            return 1; 
+        }
+    }
     return 0;
 }

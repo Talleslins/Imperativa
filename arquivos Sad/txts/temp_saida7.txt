@@ -1,0 +1,3150 @@
+LAUDO DE AVALIAÇÃO
+Nº 056/2022-L
+ESTADO DE PERNAMBUCO
+
+EREM FREI CAETANO DE MESSINA
+
+Praça Frei Caetano de Messina, s/n – Centro
+Bom Conselho/PE
+
+AGOSTO/2022
+
+RESUMO
+CONTRATO Nº 53/2021
+FINALIDADE: Obtenção do Valor de Locação Mensal
+PROPRIETÁRIO: NÃO INFORMADO
+OBJETO: EREM FREI CAETANO DE MESSINA
+SOLICITANTE: SECRETARIA DE EDUCAÇÃO E ESPORTE - SEE, por meio do
+Oficio nº 41/2020 - SEGE-SEE
+LOCALIZAÇÃO: Praça Frei Caetano de Messina, s/n - Centro – Bom Conselho/PE
+QUADRO DE ÁREAS:
+2.138,45 m²
+- Área Construída: .....................
+4.898,80 m²
+- Área do Terreno: .....................
+ESPECIFICAÇÃO DA AVALIAÇÃO:
+- Grau de Fundamentação:
+II
+- Grau de Precisão:
+RESULTADO DA AVALIAÇÃO:
+
+III
+
+R$ 10.400,00
+Dez mil e quatrocentos reais
+
+AVALIADOR: Anderson Marques da Silva – Engenheiro Civil
+
+ÍNDICE
+
+01
+1.0 – OBJETO................................................................................................................
+01
+2.0 – FINALIDADE....................................................................................................................................
+01
+3.0 – SOLICITANTE....................................................................................................................................
+01
+4.0 – PROPRIEDADE DO IMÓVEL...............................................................................................................................
+01
+5.0 – PRESSUPOSTOS....................................................................................................................................
+02
+6.0 – OBJETO DA AVALIAÇÃO....................................................................................................................................
+02
+6.1
+Localização.........................................................................................................
+02
+6.2
+Caracteristicas do Imóvel....................................................................................
+02
+6.3
+Caracteristicas da Região ....................................................................................
+03
+6.4
+Caracterização do Terreno........................................................................................
+03
+6.5
+Dimensões e Confrontantes........................................................................................
+03
+6.6
+Caracterização da Edificação........................................................................................................
+03
+7.0 – DIAGNOSTICO DE MERCADO............................................................................................................................
+03
+7.1
+Situação do Mercado.................................................................................................................
+04
+8.0 – AVALIAÇÃO....................................................................................................................................
+04
+8.1
+Metodologia.................................................................................................................
+04
+8.2
+Tratamento Estátisticos - Variáveis ......................................................................................................
+8.3
+Variáveis Independentes do Imóvel Avaliando .............................................04
+05
+8.4
+Precisão da Estimativa do Valor ..........................................................................
+05
+8.5
+Grau de Precisão .................................................................................................
+05
+8.6
+Campo de Arbítrio ................................................................................................
+06
+8.7
+Grau de Fundamentação Utilizando os Modelos de Regressão Linear ..............................................
+07
+8.8
+Cálculo do Valor Locativo ................................................................................
+07
+9.0 – ESPECIFICAÇÃO DA AVALIAÇÃO.....................................................................................................................
+07
+10.0 – CONCLUSÃO....................................................................................................................................
+ANEXOS
+
+ART;
+
+Oficio nº 41/2020 - SEGE-SEE;
+
+Informações de Áreas - LA Nº165/2015-L;
+
+Documentação (NÃO INFORMADA);
+
+Pesquisa de Dados de Mercado;
+
+Resultados Estatísticos;
+
+Registro Fotográfico;
+
+Layout - Croqui de Localização;
+
+LAUDO DE AVALIAÇÃO
+
+1.0 - OBJETO
+Trata-se do imóvel onde funciona a EREM FREI CAETANO DE MESSINA, situado
+na Praça Frei Caetano de Messina, s/n - Centro – Bom Conselho/PE.
+
+2.0 - FINALIDADE
+A finalidade do laudo é determinar o valor de locação mensal.
+3.0 - SOLICITANTE
+Este trabalho visa atender solicitação da SECRETARIA DE EDUCAÇÃO E
+ESPORTE - SEE, por meio do Oficio nº 41/2020 - SEGE-SEE.
+4.0 - PROPRIETÁRIO DO IMÓVEL
+A propriedade do imóvel não foi informada.
+5.0 - PRESSUPOSTOS
+O presente trabalho fundamenta-se nos seguintes elementos:
+A - Vistoria do imóvel realizada "in loco";
+B - Pesquisa imobiliária de imóveis ofertados ou comercializados, realizada junto a
+imobiliárias, corretores e pessoas fisicas no Município de Bom Conselho e
+cidades vizinhas;
+C - Norma Brasileira para Avaliação de Bens - ABNT NBR 14653-2:2011 - (Avaliação
+de Bens - Parte 2: Imóveis Urbanos);
+D - Publicações Técnicas Especializadas em Engenharia de Avaliações;
+E - Não foi fornecido pelo solicitante, a documentação de titularidade do imóvel;
+F - As informações apresentadas no laudo de avaliação referente a área construida,
+foi fornecida pelo solicitante por meio de parte do Laudo de Avaliação
+SAD/GEARE nº 165/2015-L e a área do terreno foi levantada "in loco";
+G - Todas as informações prestada por terceiros, foram consideradas como legítimas
+e de boa fé, assim como os documentos apresentados.
+H - Todos os dados pesquisados são de imóveis em oferta no mercado, de modo
+que utilizou-se um fator redutor de 10% sobre os preços ofertados;
+I - A vistoria ao bem foi realizada em JULHO/2022.
+
+1
+
+6.0 - OBJETO DA AVALIAÇÃO
+6.1 - Localização
+
+Fonte: Google Earth, editado por CONSULTEN
+Posição Geográfica:
+Longitute UTM: 754615.53 m E
+Zona 24 L
+Latitude UTM: 8985939.52 m S
+
+6.2 - Caracteristicas do Imóvel
+TIPO DE IMÓVEL
+
+USO
+
+Escola
+
+Institucional
+
+6.3 - Caracteristicas da Região
+Ocupação predominante
+
+Comercial
+Rede de água
+
+Infraestrutura Urbana
+
+Iluminação pública
+
+Rede telefônica
+
+Rede elétrica
+
+Guias e sargetas
+
+Pavimentação
+
+Escola
+
+Posto de Saúde
+
+Melhoramentos públicos existente Coleta de Lixo
+(disponível em um raio de até 3 km) Praça
+Igreja
+
+Passeio
+
+Transporte
+Banco
+Correios
+
+2
+
+6.4 - Caracterização do Terreno
+ÁREA TOTAL
+
+FORMATO
+
+TOPOGRAFIA
+
+SITUAÇÃO
+
+TRÂNSITO
+
+Irregular
+
+Declive p/ o L/E
+
+Esquina
+
+Forte
+
+4.898,80
+
+ACESSO
+
+TIPO DE ACESSO
+
+FECHAMENTO
+
+ORIENTAÇÃO
+
+Direto
+
+Asfalto
+
+Muro
+
+Sudoeste
+
+6.5 - Dimensões e Confrontantes
+DIMENSÕES
+
+Frente:
+
+CONFRONTANTES
+
+115,02m Praça Frei Caetano de Messina
+
+L/D:
+
+24,24m Rua J
+
+L/E:
+
+82,64m Colégio Nossa Senhora do Bom Conselho
+
+Fundos:
+
+99,78m Colégio Nossa Senhora do Bom Conselho
+
+6.6 - Caracterização da Edificação:
+ÁREA CONSTRUÍDA
+
+PADRÃO DE ACABAMENTO
+
+IDADE APARENTE
+
+ESTADO DE CONSERVAÇÃO
+
+Normal
+
+40 ANOS
+
+Reparos simples
+
+2.138,45 m²
+
+Edificação térrea e em 02 (dois) pavimentos, com fundações em concreto; fechamento em
+alvenaria de tijolos cerâmicos; piso cerâmico, cimento queimado, cimentado e pavifles; pintura à
+base de pva látex, acrílica e cal; esquadrias: de madeira, ferro e ferro com vidro; teto: em
+estrutura aparente e forro de pvc e gesso; coberta com telhas cerâmicas e fibrocimento,
+apoiadas sobre estrutura de madeira; instalações: elétricas, hidráulicas e sanitárias funcionando
+normalmente. Pé direito: 2,80m
+
+7.0 - DIAGNÓSTICO DE MERCADO
+7.1 - Situação Atual do Mercado
+Nível de Oferta
+
+Nível de Demanda
+
+Alto
+
+Alto
+
+Alto
+
+Médio/Alto
+
+Médio/Alto
+
+Médio/Alto
+
+Normal/Aquecido
+
+Médio
+
+Médio
+
+Médio
+
+Normal
+
+X
+
+Médio/Baixo
+Baixo
+
+X
+
+Médio/Baixo
+Baixo
+
+Absorção
+
+X
+
+Médio/Baixo
+Baixo
+
+Desempenho do Mercado
+Aquecido
+
+X
+
+Normal/Recessivo
+Recessivo
+
+3
+
+8.0 - AVALIAÇÃO
+8.1 - Metodologia
+Para obtenção do valor de mercado do imóvel, adotamos o Método Comparativo
+Direto de Dados de Mercado - MCDDM, onde foram colhidos dados amostrais no
+município de Bom Conselho e cidades vizinhas, que após serem submetidos a um
+tratamento estatístico inferencial com auxilio do software de regressão linear multipla e
+de redes neurais artificiais TS-Sisreg, possibilitou estimar o valor médio para
+comercialização do imóvel objeto deste trabalho.
+Quantidade de dados coletados
+Quantidade de dados efetivamente utilizados no modelo de regressão
+
+52
+38
+
+8.2 - Tratamento Estatístico - Variáves
+● Área Construída: variável quantitativa - Total da área construída medida em metros
+quadrados, utilizada para explicar a variação do preço de mercado dos imóveis usados como
+referência em função do tamanho da área dos mesmos;
+
+● Padrão Construtivo: variável código alocado - Utilizada para explicar as variações de preço
+de mercado devido ao padrão de construção atual dos imóveis pesquisados, sendo 1,00 para
+imóvel padrão baixo; 2,00 para imóveis de padrão regular e 3,00 para imóveis de padrão alto;;
+
+● Tipologia: variável dicotômica - Utilizada para explicar a variação de preços de acordo com o
+tipo de imóvel e finalidade do mesmo, assim definidos: Imóveis comerciais = 1,00; Imóveis
+residenciais = 0,00;
+
+● PIB (Per Capta): variável proxy - Utilizada para explicar as variações de preço de mercado
+em função do Produto Interno Bruto percapta dos imóveis pesquisados (Fonte: Condepe
+2018);
+
+● Ano: variável dicotômica - Utilizada para explicar as variações de preço de mercado em
+função da data em que foram coletadas, sendo: 1,00 para o ano de 2022 e 0,00 para o ano
+de 2021.
+
+● Valor Unitário (R$/m²): Variável dependente.
+Equação do modelo de Regressão Linear
+Preço Unitário - 10% =7,3325028 *Área de Construção ^ -0,28960874 *e ^ (0,085952554 *Padrão
+Construtivo² ) *e ^ (0,75288991 *Tipologia ) *e ^ (2,7604499e-09 *PIB² ) *e ^ (0,41776645 * Ano )
+
+8.3 - Variáveis Independentes do Imóvel Avaliando
+2.138,45 m²
+- Área Construída: ..............................................................................
+- Padrão Construtivo: .......................................................................................
+2
+- Tipologia: .......................................................................................
+1
+- PIB (Per Capta): ..................................................................................................
+R$ 10.422,57
+- Ano: ..........................................................................................................
+1
+4
+
+8.4 - Precisão da Estimativa do Valor
+VALOR CENTRAL ESTIMADO NO MODELO DE REGRESSÃO
+
+Intervalo de confiança de 80% em torno da estimativa
+Desvios relativos do intervalo ao valor estimado
+
+4,88
+MÍNIMO
+
+4,07
+
+MÁXIMO
+
+5,86
+
+MÍNIMO
+
+16,71%
+
+MÁXIMO
+
+20,06%
+
+AMPLITUDE TOTAL
+
+36,77%
+
+Intervalo de Confiança
+
+Valor R$
+
+Área (m²)
+
+Valor Total R$
+
+MÍNIMO
+MÁXIMO
+
+4,07
+5,86
+
+2.138,45
+
+8.703,49
+12.531,32
+
+8.5 - Grau de Precisão
+Tabela 5 - NBR 14653-2:2011 - Item 9.2.3
+Descrição
+
+III
+
+II
+
+I
+
+GRAU
+ATINGIDO
+
+Amplitude do intervalo de confiança de 80% em torno do
+valor central
+
+≤ 30%
+
+≤ 40%
+
+≤ 50%
+
+II
+
+8.6 - Campo de Arbítrio
+Amplitude
+
+Valor R$
+
+- 15%
+0
++ 15%
+
+4,15
+4,88
+5,61
+
+Área (m²)
+
+2.138,45
+
+Valor Total R$
+
+8.874,57
+10.435,64
+11.996,70
+
+5
+
+8.7 - Grau de Fundamentação Utilizando os Modelos de Regressão Linear
+Tabela 1 - NBR 14653-2:2011 - Item 9.2.1
+Item
+
+Descrição
+
+GRAU
+
+Pontuação
+
+III
+
+II
+
+I
+Adoção de situação
+paradigma
+
+1
+
+Caracterização do
+imóvel avaliando
+
+2
+
+Completa quanto a todas
+as variáveis analisadas
+
+Completa quanto às
+variáveis utilizadas no
+modelo
+
+2
+
+Quantidade mínima de
+dados de mercado
+Efetivamente Utilizados
+
+3
+
+6 (k + 1), onde k é o
+número de variáveis
+independentes
+
+4 (k + 1), onde k é o número
+de variáveis independentes
+
+3 (k + 1), onde k é o
+número de variáveis
+independentes
+
+2
+
+Apresentação de
+informações relativas a
+todos os dados e
+variáveis analisados na
+modelagem, com foto e
+características
+observadas no local pelo
+autor do laudo
+
+Apresentação de
+informações relativas a
+todos os dados e variáveis
+analisados na modelagem
+
+Apresentação de
+informações relativas aos
+dados e variáveis
+efetivamente utilizados
+no modelo
+
+3
+
+Identificação dos dados
+de mercado
+
+Admitida, desde que:
+Admitida para apenas uma
+a) as medidas das
+variável, desde que:
+características do imóvel
+a) as medidas das
+avaliando não sejam
+características do imóvel
+superiores a 100 % do
+avaliando não sejam
+limite amostral superior,
+superiores a 100 % do limite nem inferiores à metade
+amostral superior, nem
+do limite amostral
+inferiores à metade do limite
+inferior;
+amostral inferior;
+b) o valor estimado não
+b) o valor estimado não
+ultrapasse 20 % do valor
+ultrapasse 15 % do valor
+calculado no limite da
+calculado no limite da
+fronteira amostral, para
+fronteira amostral, para a
+as referidas variáveis, de
+referida variável, em módulo per si e simultaneamente, e
+em módulo
+
+4
+
+Extrapolação
+
+3
+
+Não admitida
+
+5
+
+Nível de significância
+(somatório das duas
+caldas) máximo para
+rejeição da hipotese
+nula de cada regressor
+(teste bicaudal)
+
+3
+
+10%
+
+20%
+
+30%
+
+6
+
+Nível de significância
+máximo admitido para
+rejeição da hipotese
+nula do modelo de
+regressão através do
+teste de F de Snedecor
+
+3
+
+1%
+
+2%
+
+5%
+
+TOTAL DE PONTOS OBTIDOS
+
+16
+
+Graus
+
+III
+
+II
+
+I
+
+Pontos mínimos
+
+16
+
+10
+
+6
+
+GRAU
+ATINGIDO
+
+Itens obrigatórios
+
+2, 4, 5 e 6 no grau III e os
+demais no mínimo no grau II
+
+2, 4, 5 e 6 no grau II e os
+demais no mínimo no grau I
+
+Todos no mínimo no grau I
+
+III
+
+6
+
+8.8 - Cálculo do Valor Locativo
+Ve = A x Vunit
+Sendo:
+VL - Valor Locativo (R$)
+A - Área Construída (m²)
+Vunit - Valor Unitário (R$/m²)
+Adotando o valor central de R$
+temos:
+VL =
+2.138,45 m² X R$
+VL =
+
+R$ 10.435,64
+
+4,88 /m² encontrado no modelo de regressão,
+4,88 /m²
+Dez mil quatrocentos e trinta e cinco reais e sessenta e
+quatro centavos
+
+9.0 - ESPECIFICAÇÃO DA AVALIAÇÃO
+METODOLOGIA
+
+GRAU DE
+FUNDAMENTAÇÃO
+
+GRAU DE PRECISÃO
+
+III
+
+II
+
+Método Comparativo Direto de Dados de Mercado - Regressão
+
+10.0 - CONCLUSÃO
+Considerando a metodologia utilizada, concluímos em números redondos, que
+o valor de LOCAÇÃO MENSAL do imóvel onde funciona à EREM FREI CAETANO DE
+MESSINA, situada na Praça Frei Caetano de Messina, s/n – Centro – Bom
+Conselho/PE, de propriedade não informada, é de:
+
+R$ 10.400,00
+
+Dez mil e quatrocentos reais
+
+Este laudo de avaliação contém 32 páginas, sendo esta assinada digitalmente.
+
+Recife (PE), 12 de agosto de 2022
+
+ANDERSON
+Assinado de forma digital
+por ANDERSON MARQUES
+MARQUES DA
+DA SILVA:04512868470
+SILVA:04512868470
+_______________________________
+Anderson Marques da Silva
+CONFEA - CREA/AL
+RN: 0214890880
+7
+
+ANEXOS
+ART;
+Oficio nº 41/2020 - SEGE-SEE;
+Informações de Áreas - LA Nº165/2015-L;
+Documentação (NÃO INFORMADA);
+Pesquisa de Dados de Mercado;
+Resultados Estatísticos;
+Registro Fotográfico;
+Layout - Croqui de Localização
+
+Página 1/1
+
+Anotação de Responsabilidade Técnica - ART
+Lei n° 6.496, de 7 de dezembro de 1977
+
+CREA-AL
+
+ART OBRA / SERVIÇO
+Nº AL20210251582
+
+Conselho Regional de Engenharia e Agronomia de Alagoas
+
+INICIAL
+1. Responsável Técnico
+ANDERSON MARQUES DA SILVA
+
+Título profissional: ENGENHEIRO CIVIL
+
+RNP: 0214890880
+Registro: 0214890880AL
+
+Empresa contratada: CONSULTEN - CONSULTORIA DE ENGENHARIA LTDA.
+
+Registro: 0000000296-AL
+
+2. Dados do Contrato
+
+Contratante: SECRETARIA DE ADMINISTRAÇÃO
+
+CPF/CNPJ: 10.572.022/0001-80
+Nº: 194
+
+AVENIDA ANTÔNIO DE GÓES
+
+Complemento:
+
+Bairro: BRASÍLIA TEIMOSA
+
+Cidade: RECIFE
+
+UF: PE
+
+CEP: 51010000
+
+Contrato: 053/2021
+
+Celebrado em: 04/10/2021
+
+Valor: R$ 50.000,00
+
+Tipo de contratante: Pessoa Juridica de Direito Público
+
+Ação Institucional: Outros
+3. Dados da Obra/Serviço
+
+Nº: 194
+
+AVENIDA ANTÔNIO DE GÓES
+
+Complemento:
+
+Bairro: BRASÍLIA TEIMOSA
+
+Cidade: RECIFE
+Data de Início: 05/10/2021
+
+UF: PE
+Previsão de término: 04/10/2022
+
+Finalidade: SEM DEFINIÇÃO
+
+CEP: 51010000
+Coordenadas Geográficas: 0, 0
+
+Código: Não Especificado
+
+Proprietário: SECRETARIA DE ADMINISTRAÇÃO
+
+CPF/CNPJ: 10.572.022/0001-80
+
+4. Atividade Técnica
+8 - Consultoria
+
+Quantidade
+
+Unidade
+
+1,00
+
+un
+
+9 - Avaliação > CONSTRUÇÃO CIVIL > EDIFICAÇÕES > DE EDIFICAÇÃO > #1.1.1.1 - DE
+ALVENARIA
+Após a conclusão das atividades técnicas o profissional deve proceder a baixa desta ART
+5. Observações
+
+REFERENTE AO CONTRATO Nº 053/2021 - PARA PRESTAÇÃO DE SERVIÇOS DE ELABORAÇÃO DE LAUDOS DE AVALIAÇÃO DE BENS
+IMÓVEIS, COM A FINALIDADE DE DETERMINAR O VALOR LOCATIVO E/OU MERCADO, UTILIZANDO AS SEGUINTES METODOLOGIAS:
+MÉTODO COMPARATIVO DIRETO DE DADOS DE MERCADO - MCDDM, MÉTODO EVOLUTIVO E MÉTODO DA QUANTIFICAÇÃO DO CUSTO.
+6. Declarações
+- Declaro que estou cumprindo as regras de acessibilidade previstas nas normas técnicas da ABNT, na legislação específica e no decreto n.
+5296/2004.
+- Cláusula Compromissória: Qualquer conflito ou litígio originado do presente contrato, bem como sua interpretação ou execução, será resolvido por
+arbitragem, de acordo com a Lei no. 9.307, de 23 de setembro de 1996, por meio do Centro de Mediação e Arbitragem - CMA vinculado ao Crea-AL,
+nos termos do respectivo regulamento de arbitragem que, expressamente, as partes declaram concordar.
+7. Entidade de Classe
+
+ANDERSON MARQUES
+DA SILVA:04512868470
+
+SEM INDICACAO
+8. Assinaturas
+
+Assinado de forma digital por ANDERSON
+MARQUES DA SILVA:04512868470
+Dados: 2021.12.02 21:26:16 -03'00'
+
+ANDERSON MARQUES DA SILVA - CPF: 045.128.684-70
+
+Declaro serem verdadeiras as informações acima
+________________, ________ de ___________________ de ________
+Local
+
+data
+
+SECRETARIA DE ADMINISTRAÇÃO - CNPJ: 10.572.022/0001-80
+
+9. Informações
+* A ART é válida somente quando quitada, mediante apresentação do comprovante do pagamento ou conferência no site do Crea.
+10. Valor
+
+Valor da ART: R$ 233,94
+
+Registrada em: 02/12/2021
+
+Valor pago: R$ 233,94
+
+Nosso Número: 8301828370
+
+A autenticidade desta ART pode ser verificada em: http://crea-al.sitac.com.br/publico/, com a chave: Wc59c
+Impresso em: 02/12/2021 às 21:24:19 por: , ip: 189.127.184.96
+www.crea-al.org.br
+
+crea-al@crea-al.org.br
+
+Tel: (82) 2123-0866
+
+Fax: (82) 2123-0894
+
+CREA-AL
+
+Conselho Regional de Engenharia
+e Agronomia de Alagoas
+
+15/03/2022 15:14
+
+SEI/GOVPE - 6824869 - GOVPE - Ofício
+
+Oficio nº 41/2020 - SEGE-SEE.
+Recife, 22 de maio de 2020.
+Ao Senhor
+Luís Eduardo Cavalcanti Antunes
+Secretário Executivo de Administração - SEADM
+Av. Antônio de Goes, 194, Bairro Pina, Recife/PE, CEP 51010-180
+SECRETARIA DE ADMINISTRAÇÃO DO ESTADO DE PERNAMBUCO - SAD/PE
+Assunto: Solicitação de um laudo de avaliação locativo da Escola Estadual Frei Caetano de Messina.
+Referência: Ao responder este Ofício, favor indicar expressamente o Processo SEI
+nº 1400004687.000584/2020-31
+
+Senhor Secretário Executivo,
+Cumprimentando-o cordialmente, faço a solicitação de 01 (um) Laudo de Avaliação
+locativo, do imóvel localizado na Praça Frei Caetano de Messina, s/n, Centro, Bom Conselho – PE, onde
+funciona a Escola Estadual Frei Caetano de Messina. Telefone para contato: Essony Ewagna, (87) 37618414; cggr.gream@hotmail.com.
+Contando com o apoio de V.S.ª fico no aguardo do atendimento quanto ao presente pleito
+e, renovando expressões de estima e consideração, subscrevo-me.
+Atenciosamente,
+
+JOÃO CARLOS CINTRA CHARAMBA
+Secretário Executivo de Gestão da Rede
+Documento assinado eletronicamente por JOÃO CARLOS CINTRA CHARAMBA, em 22/05/2020, às
+11:01, conforme horário oficial de Recife, com fundamento no art. 10º, do Decreto nº 45.157, de 23
+de outubro de 2017.
+A autenticidade deste documento pode ser conferida no site
+http://sei.pe.gov.br/sei/controlador_externo.php?
+acao=documento_conferir&id_orgao_acesso_externo=0, informando o código verificador 6824869 e
+o código CRC 67D3CB25.
+
+SECRETARIA DE EDUCAÇÃO E ESPORTES DO ESTADO DE PERNAMBUCO
+https://sei.pe.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=8403730&infra_sistem…
+
+1/2
+
+15/03/2022 15:14
+
+SEI/GOVPE - 6824869 - GOVPE - Ofício
+
+Av. Afonso Olindense, 1513, - Bairro Várzea, Recife/PE - CEP 50810-900, Telefone: (81) 3183-8200
+
+https://sei.pe.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=8403730&infra_sistem…
+
+2/2
+
+LAUDO DE AVALIAÇÃO SAD/GEARE
+nº 165/2015-L
+
+Praça Frei Caetano de Messina, s/n, Centro, Bom Conselho
+
+Agosto de 2015
+
+PE.
+
+RESUMO
+
+LAUDO DE AVALIAÇÃO SAD/GEARE
+nº 165/2015-L
+SOLICITANTE: Secretaria de Educação do Estado de Pernambuco (SEE/PE); Gerência
+Administrativa da Rede Escolar (GEARE), mediante a Ofício nº 026/2015, datado de
+20/03/2015.
+FINALIDADE: Obter o valor locativo do imóvel.
+OBJETO: Imóvel Comercial.
+LOCALIZAÇÃO: Praça Frei Caetano de Messina, s/n, Centro, Bom Conselho PE.
+QUADRO DE ÁREAS
+- Área Construída total: 2.138,45 m².
+- Bloco 01: 97,94 m²;
+- Bloco 02: 321,20 m²;
+- Bloco 03: 1.719,31 m².
+ESPECIFICAÇÃO DA AVALIAÇÃO
+- Grau de Fundamentação: II
+- Grau de Precisão: II
+RESULTADO:
+
+R$ 8.500,00 (oito mil e quinhentos reais).
+
+AVALIADOR(ES):
+Cezar Patrick Uchôa Pantoja
+Gestor de Obras | Arquiteto
+CAU A64819-1
+
+Leonardo Oliveira de Meira Lins
+Gestor de Obras | Arquiteto
+CAU A64759-4
+
+Euse Maria Soares Vieira
+Gestor de Obras | Arquiteta
+CAU A4876-3
+
+Próximo a BR-232 (Açude Dr. Vieira) - 08º04'12.0"S 34º54'05.60"W
+
+Rua Maj. Aprigio da Foncêca,
+
+Proximo ao posto BR
+
+7
+
+8
+
+9
+
+Bezerros
+
+Bezerros
+
+Caruaru
+
+Bezerros
+
+* Av. Brasil, (ao lado da Pipoca Gravatá)
+
+Av. João Soares Machado, 1000A-B
+
+Av. João Soares Machado, 1000A
+
+17
+
+18
+
+Novo Gravatá
+
+Av. Cícero Batista de Oliveira, 1963 (ao lado do Restaurante Dona
+Severina)
+
+15
+
+16
+
+São Sebastiao
+
+Av. Maj. Aprígio da Fonseca, 740 (próximo ao Detran)
+
+14
+
+Alto do Moura
+
+Alto do Moura
+
+Novo Gravatá
+
+Retiro
+
+Av. Maj. Aprígio da Fonseca
+
+13
+
+Santo Amaro
+
+Av. Monsenhor Florentino, 146
+
+12
+
+São Pedro
+
+Rua Maj. Aprigio da Foncêca, 89
+
+6
+
+Toritama
+
+* Tv. Laurindo Félix, (ao lado da WG Madeireira)
+
+Rua Projetada
+
+5
+
+Toritama
+
+11
+
+BR 104
+
+4
+
+Nova Caruaru
+
+São Pedro
+
+Av. Transcontinental, 267
+
+3
+
+Petropolis
+
+* Tv. Laurindo Félix, (ao lado da Mauricio Telhas e Madeiras)
+
+Rua Antenor Navarro, 41
+
+2
+
+Centro Pesqueira
+
+Bairro
+
+10
+
+60mts acesso ao centro da cidade de Pesqueira/PE
+
+Dado
+
+1
+
+Endereço
+
+Caruaru
+
+Caruaru
+
+Gravatá
+
+Gravatá
+
+Bezerros
+
+Bezerros
+
+Bezerros
+
+Bezerros
+
+Bezerros
+
+Bezerros
+
+Bezerros
+
+Caruaru
+
+Bezerros
+
+Toritama
+
+Toritama
+
+Caruaru
+
+Caruaru
+
+Pesqueira
+
+Município
+
+250,00
+
+Delson Maranhão - (81)
+9.9971-4340
+Delson Maranhão - (81)
+9.9971-4340
+Ernesto - (81) 9.98466543
+Rubinho - (81) 9.99816333
+Rubinho - (81) 9.99816333
+Maria - (81) 9.91925342 / 9.9714-2245
+Veloso - (81) 998414999
+Anderson - (81) 9.91611926
+Anderson - (81) 9.91611926
+
+1600,00
+
+2950,00
+
+500,00
+
+360,00
+
+200,00
+
+540,00
+
+252,00
+
+270,00
+
+600,00
+
+Beto Albuquerque
+
+500,00
+
+1400,00
+
+Elizeu - (81) 9.91042777
+Beto Albuquerque
+
+200,00
+
+350,00
+
+250,00
+
+Kleber
+
+Orlando
+
+Orlando
+
+360,00
+
+200,00
+
+Osvaldo & Filho - (81)
+9.9982-3141
+Dona Zene
+
+90,00
+
+Área Construída
+(m²)
+
+Enilda 02187996053308
+
+Fonte
+
+Padrão
+Construtivo
+2
+
+2
+
+2
+
+1
+
+1
+
+1
+
+2
+
+2
+
+2
+
+2
+
+3
+
+2
+
+2
+
+1
+
+1
+
+2
+
+3
+
+1
+
+1
+
+1
+
+0
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+0
+
+0
+
+0
+
+Tipologia
+
+VARIÁVEIS EFETIVAMENTE UTILIZADAS
+
+20.028,26
+
+20.028,26
+
+13.479,21
+
+13.479,21
+
+11.892,04
+
+11.892,04
+
+11.892,04
+
+11.892,04
+
+11.892,04
+
+11.892,04
+
+11.892,04
+
+20.028,26
+
+11.892,04
+
+14.800,44
+
+14.800,44
+
+20.028,26
+
+20.028,26
+
+10.269,85
+
+PIB
+
+PESQUISA DE MERCADO
+
+Ano
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+9,00
+
+9,00
+
+5,40
+
+7,50
+
+4,50
+
+3,33
+
+6,07
+
+5,00
+
+5,40
+
+5,70
+
+8,10
+
+6,43
+
+6,75
+
+6,43
+
+7,20
+
+5,00
+
+9,00
+
+4,00
+
+Preço Unitário
+10% (R$)
+
+Av. Leão Dourado, 469
+
+Margens da Rod. BR-104 (Próximo ao Polo Caruaru)
+
+21
+
+22
+
+R. Prof. José Leão, 429 - 8°16'40.4"S 35°58'10.3"W http://www.heronildoimoveis.com.br/imovel/casa-comercial-2/
+R. Saldanha Marinho, 506 http://www.heronildoimoveis.com.br/imovel/casa-comercial/
+Av. José Rodrigues de Jesus, 360 (
+https://www.imovelweb.com.br/propriedades/casa-comercial-paraalugar-2950402319.html ) - 8°17'22.0"S 35°57'39.8"W
+Margens da BR-232, (ao lado do Campos IFPE) - 8°22'02.7"S 36°40'46.1"W
+
+27
+
+* R. Duque de Caxias, 20
+
+Av. Dr. Joaquim de Brito, 266
+
+35
+
+36
+
+Av. Dr. Joaquim de Brito, 262
+
+Prado
+
+* Av. Heraldo Gueiros, s/n
+
+33
+
+34
+
+Prado
+
+R. São Judas Tadeu, 8
+
+32
+
+Centro
+
+Prado
+
+Prado
+
+Prado
+
+* Av. Heraldo Gueiros, 230
+
+31
+
+Redenção
+
+*
+
+Indianópolis
+
+Maurício de Nassau
+
+Maurício de Nassau
+
+Divinópolis
+
+Universitário
+
+Petropolis
+
+Centro
+
+Nova Caruaru
+
+Caiuca
+
+Distrito Industrial
+
+Alto do Moura
+
+Bairro
+
+30
+
+29
+
+28
+
+26
+
+25
+
+Rua Antenor Navarro, 39
+Margens da PE-095 (a 300m da Av. Portugal) - 8°15'24.3"S 35°57'27.7"W
+- https://pe.olx.com.br/grande-recife/comercio-e-industria/excelentegalpao-em-caruaru-aluguel-794547927#
+Av. Joaquim Nabuco, 217- 8°16'48.4"S 35°58'35.4"W
+
+24
+
+* R. Mte. Pedro, 32
+
+Av. Airon Wellington Andrade
+
+20
+
+23
+
+Av. João Soares Machado, 1000B
+
+Dado
+
+19
+
+Endereço
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Caruaru
+
+Caruaru
+
+Caruaru
+
+Caruaru
+
+Caruaru
+
+Caruaru
+
+Caruaru
+
+Caruaru
+
+Caruaru
+
+Bezerros
+
+Caruaru
+
+Município
+
+1350,00
+
+Anderson - (81) 9.91611926
+José Antônio - (81)
+9.9133-1916
+Cássia Monteiro - (81)
+9.9622-5393
+Moreira Imóveis - (81)
+9.9833-1011
+Cássia Monteiro - (81)
+9.9622-5393
+Osvaldo & Filho - (81)
+9.9982-3141
+
+350,00
+
+180,00
+
+85,00
+
+Leandro Monteiro - (81) 9.9100-0069
+106,00
+
+Leandro Monteiro - (81) 9.9100-0069
+60,00
+
+Leandro Monteiro - (81) 9.9100-0069
+82,50
+
+Rocha - (81) 9.9948-7279
+
+Jailson - (81) 9.9603-9491
+
+Gilmar - (87) 9.9103-2159 / 9.9104-3070
+132,00
+
+Imobiliária Rocha - (87) 3835-5396
+700,00
+
+Osvaldo & Filho - (81) 9.9982-3141
+200,00
+
+Heronildo Imóveis - (81) 9.9999-9007
+230,00
+
+Heronildo Imóveis - (81) 9.9999-9007
+260,00
+
+Lania - (81) 9.9716-7469
+
+Cássia Monteiro - (81) 9.9622-5393
+400,00
+
+200,00
+
+450,00
+
+1500,00
+
+960,00
+
+1200,00
+
+ÁREA (m²)
+
+Fonte
+
+Padrão
+Construtivo
+2
+
+1
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+3
+
+2
+
+2
+
+1
+
+2
+
+1
+
+0
+
+0
+
+1
+
+0
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+0
+
+0
+
+1
+
+1
+
+1
+
+1
+
+Tipologia
+
+VARIÁVEIS EFETIVAMENTE UTILIZADAS
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+20.028,26
+
+20.028,26
+
+20.028,26
+
+20.028,26
+
+20.028,26
+
+20.028,26
+
+20.028,26
+
+20.028,26
+
+20.028,26
+
+11.892,04
+
+20.028,26
+
+PIB
+
+PESQUISA DE MERCADO
+
+Ano
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+50,94
+
+6,00
+
+4,36
+
+3,25
+
+7,06
+
+4,77
+
+1,54
+
+16,20
+
+13,70
+
+12,11
+
+15,43
+
+7,88
+
+9,00
+
+28,00
+
+12,00
+
+11,25
+
+3,75
+
+9,00
+
+Vlr. Unitário
+(R$)
+
+Dado
+
+Prado
+
+Centenário
+Centro
+
+* Av. Eraldo Gueiros
+
+Rodovia BR-232
+
+* Rodovia BR-232
+
+* Rua Belavista 95
+
+Rodovia BR-232
+
+Rua Sete de Setembro - 9°10'8.67"S 36°40'53.40"O
+
+Av. Tenente Raul Holanda - 9°10'15.23"S 36°40'56.07"O
+
+Rua Cleto Campelo 342, 9° 9'52.03"S 36°41'11.83"O
+
+Rua Capitão Lisimaco - 9° 9'48.13"S 36°41'19.36"O
+
+44
+
+45
+
+46
+
+47
+
+48
+
+49
+
+50
+
+51
+
+52
+
+( * ) Dados descartados no modelo
+
+Centro
+
+* Av. Ézio Araújo, 342
+
+43
+
+Centro
+
+Centro
+
+Prado
+
+Xucurus
+
+R. Dep. Elizeu, 24
+
+42
+
+Centro
+
+Av. Ézio Araújo, 513
+
+Centro
+
+* Av. Central, s/n
+
+40
+
+41
+
+Centro
+
+Av. Central, 175
+
+39
+
+Centro
+
+Centro
+
+R. Duque de Caxias, 100
+
+* R. Duque de Caxias, 30
+
+Bairro
+
+38
+
+37
+
+Endereço
+
+Bom Conselho
+
+Bom Conselho
+
+Bom Conselho
+
+Bom Conselho
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Pesqueira
+
+Município
+
+ÁREA (m²)
+290,00
+
+100,00
+
+357,00
+
+160,00
+
+Paulo - (87) 99991-9129
+
+Joseane - (87) 99925-4120
+
+Neide- (87) 99925-4120
+
+Maria - (87) 98101-9988
+
+104,00
+
+100,00
+
+64,00
+
+85,00
+
+Áreas e Galpões LTDA - (81) 99833-1011
+3850,00
+
+Imob. Rocha - (87) 3835-5396140,00
+
+Imob. Rocha - (87) 3835-5396120,00
+
+Imob. Rocha - (87) 3835-539680,00
+
+Imob. Rocha - (87) 3835-5396180,00
+
+Leandro Monteiro - (81) 9.9100-0069
+480,00
+
+Rocha - (81) 9.9948-7279
+
+Rocha - (81) 9.9948-7279
+
+Rocha - (81) 9.9948-7279
+
+Ricardo - (87) 9.9164-4447 130,00
+
+(87) 9.9978-6909
+
+Leandro Monteiro - (81) 9.9100-0069
+125,00
+
+Fonte
+
+Padrão
+Construtivo
+1
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+1
+
+2
+
+2
+
+1
+
+2
+
+3
+
+3
+
+3
+
+2
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+Tipologia
+
+VARIÁVEIS EFETIVAMENTE UTILIZADAS
+
+10.422,57
+
+10.422,57
+
+10.422,57
+
+10.422,57
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+10.269,85
+
+PIB
+
+PESQUISA DE MERCADO
+
+Ano
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+10,38
+
+10,80
+
+14,06
+
+10,59
+
+2,81
+
+3,54
+
+6,00
+
+7,31
+
+3,25
+
+15,00
+
+13,50
+
+11,34
+
+28,13
+
+24,23
+
+18,62
+
+43,20
+
+Vlr. Unitário
+(R$)
+
+__________________________________________________________________________________
+RESULTADOS ESTATÍSTICOS
+Data de referência:
+12/08/2022 09:19:36
+Informações complementares:
+ Número de variáveis: 6
+ Número de variáveis consideradas: 6
+ Número de dados: 52
+ Número de dados considerados: 38
+Resultados Estatísticos:
+Linear
+ Coeficiente de correlação: 0,882675
+ Coeficiente de determinação: 0,779116
+ Coeficiente de determinação ajustado: 0,744603
+ Fisher-Snedecor: 22,57
+ Significância: 0,01
+Não-Linear
+ Coeficiente de determinação: 0,755687
+Normalidade dos resíduos
+ 63% dos resíduos situados entre -1 e +1 s
+ 94% dos resíduos situados entre -1,64 e +1,64 s
+ 100% dos resíduos situados entre -1,96 e +1,96 s
+Outliers do Modelo: 0
+Equação
+Regressores
+ Área de Construção
+ Padrão Construtivo
+ Tipologia
+ PIB
+ Ano
+ Preço Unitário - 10%
+
+Equação
+ln(x)
+x²
+x
+x²
+x
+ln(y)
+
+T-Observado Significância
+-5,93
+0,01
+4,60
+0,01
+6,53
+0,01
+6,38
+0,01
+3,43
+0,17
+
+Crescimento Não-Linear
+-13,60 %
+6,81 %
+112,00 %
+8,41 %
+51,90 %
+
+Moda:
+Preço Unitário - 10% =7,3325028 *Área de Construção ^ -0,28960874 *e ^ (0,085952554 *Padrão Construtivo² ) *e ^ (0,75288991
+*Tipologia ) *e ^ (2,7604499e-09 *PIB² ) *e ^ (0,41776645 * Ano )
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+Data de referência:
+12/08/2022 09:20:03
+Informações complementares:
+Identificador: EREM FREI CAETANO DE MESSINA
+Endereço: PRAÇA FREI CAETANO DE MESSINA, S/N - CENTRO
+Complemento:
+Município: BOM CONSELHO
+
+UF: PERNAMBUCO
+
+Dados do imóvel avaliado:
+ Área de Construção
+ Padrão Construtivo
+ Tipologia
+ PIB
+ Ano
+
+2.138,45
+2
+1
+10.422,57
+1
+
+Valores da Moda para 80 % de confiança
+ Preço Unitário - 10% Médio: 4,88
+ Preço Unitário - 10% Mínimo: 4,07
+ Preço Unitário - 10% Máximo: 5,86
+Precisão: Grau II
+Moda:
+Preço Unitário - 10% =7,3325028 *Área de Construção ^ -0,28960874 *e ^ (0,085952554 *Padrão Construtivo² ) *e ^ (0,75288991
+*Tipologia ) *e ^ (2,7604499e-09 *PIB² ) *e ^ (0,41776645 * Ano )
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+MODELO: EREM FREI CAETANO DE MESSINA
+CARACTERÍSTICAS DA AMOSTRA
+DADOS
+Total da Amostra
+Utilizados
+Outlier
+
+: 52
+: 38
+: 0
+
+VARIÁVEIS
+Total
+: 6
+Utilizadas
+: 6
+Grau Liberdade : 32
+
+MODELO LINEAR DE REGRESSÃO – Escala da Variável Dependente: ln(y)
+COEFICIENTES
+Correlação
+: 0,88268
+Determinação : 0,77912
+Ajustado
+: 0,74460
+
+VARIAÇÃO
+Total
+Residual
+Desvio Padrão
+
+F-SNEDECOR
+F-Calculado
+Significância
+
+D-WATSON
+D-Calculado
+: 1,83414
+Resultado Teste : Não auto-regressão 90%
+
+: 22,57448
+: < 0,01000
+
+: 8,88357
+: 1,96224
+: 0,24763
+
+NORMALIDADE
+Intervalo Classe % Padrão % Modelo
+-1 a 1
+68
+63
+-1,64 a +1,64
+90
+94
+-1,96 a +1,96
+95
+100
+
+MODELO UTILIZADO NA ESTIMATIVA DE VALOR (Moda)
+Y = 7,332503 * X1-0,289609 * 2,718(0,085953 * X2 ² ) * 2,718(0,752890 * X3) * 2,718(0,000000 * X4 ² )
+* 2,718(0,417766 * X5)
+MODELO DE ESTIMATIVA – PRINCIPAIS INDICADORES
+AMOSTRA
+Média
+: 9,19
+Variação Total : 762,80
+Variância
+: 20,07
+Desvio Padrão : 4,48
+
+MODELO
+Coefic. Aderência
+Variação Residual
+Variância
+Desvio Padrão
+
+: 0,75569
+: 186,36
+: 5,82
+: 2,41
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+GRÁFICO DE ADERÊNCIA (Valor Observado X Valor Calculado)
+
+Histograma de Resíduos Padronizados X Curva Normal Padrão
+
+Distribuição de Valores Ajustados X Resíduos Padronizados
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+DESCRIÇÃO DAS VARIÁVEIS
+X1 Área de Construção
+Área construída medida em metros quadrados
+Tipo: Quantitativa
+Amplitude: 60,00 a 3850,00
+Impacto esperado na dependente: Negativo
+10% da amplitude na média: -13,60 % na estimativa
+
+X2 Padrão Construtivo
+1 = Padrão Baixo; 2 = Padrão regular; 3 = Padrão alto.
+Tipo: Código Alocado
+Amplitude: 1,00 a 3,00
+Impacto esperado na dependente: Positivo
+10% da amplitude na média: 6,81 % na estimativa
+Micronumerosidade: atendida.
+
+X3 Tipologia
+0 = Para imóveis residenciais;
+1 = Para imóveis comerciais.
+Tipo: Dicotômica Isolada
+Amplitude: 0,00 a 1,00
+Impacto esperado na dependente: Positivo
+Diferença entre extremos: 112,00 % na estimativa
+Micronumerosidade: atendida.
+
+X4 PIB
+PIB per capta - Produto Interno Bruto percapta dos imóveis
+pesquisados (Fonte: Condepe 2018)
+Tipo: Proxy
+Amplitude: 10269,85 a 20028,26
+Impacto esperado na dependente: Positivo
+10% da amplitude na média: 8,41 % na estimativa
+
+X5 Ano
+0 = Para imóveis ano 2021;
+1 = Para imóveis ano 2022.
+Tipo: Dicotômica Isolada
+Amplitude: 0,00 a 1,00
+Impacto esperado na dependente: Positivo
+Diferença entre extremos: 51,90 % na estimativa
+Micronumerosidade: atendida.
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+Y Preço Unitário - 10%
+Variável dependente
+Tipo: Dependente
+Amplitude: 2,81 a 24,23
+Micronumerosidade para o modelo: atendida.
+
+PARÂMETROS DE ANÁLISE DAS VARIÁVEIS INDEPENDENTES
+VARIÁVEL
+X1 Área de
+Construção
+
+Escala
+Linear
+ln(x)
+
+T-Student
+Calculado
+-5,93
+
+Significância
+(Soma das Caudas)
+0,01
+
+Determ. Ajustado
+(Padrão = 0,74460)
+0,48014
+
+X2 Padrão
+Construtivo
+
+x²
+
+4,60
+
+0,01
+
+0,58881
+
+X3 Tipologia
+
+x
+
+6,53
+
+0,01
+
+0,42282
+
+X4 PIB
+
+x²
+
+6,38
+
+0,01
+
+0,43738
+
+X5 Ano
+
+x
+
+3,43
+
+0,17
+
+0,66110
+
+MATRIZ DE CORRELAÇÃO ENTRE VARIÁVEIS (Valores em percentual)
+
+Padrão Construtivo
+
+Tipologia
+
+PIB
+
+Ano
+
+Preço Unitário - 10%
+
+52
+
+74
+
+65
+
+22
+
+72
+
+51
+
+34
+
+16
+
+63
+
+64
+
+39
+
+76
+
+71
+
+75
+
+Forma Linear
+
+Área de Construção
+
+MATRIZ SUPERIOR – PARCIAIS
+MATRIZ INFERIOR – ISOLADAS
+
+Variável
+
+•
+•
+
+X1
+
+ln(x)
+
+X2
+
+x²
+
+11
+
+X3
+
+x
+
+38
+
+-4
+
+X4
+
+x²
+
+48
+
+18
+
+-1
+
+X5
+
+x
+
+-50
+
+6
+
+-9 -66
+
+ln(y) -22
+
+47
+
+30
+
+Y
+
+25
+
+52
+20
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+RESULTADOS ESTATÍSTICOS DOS DADOS EFETIVAMENTE UTILIZADOS
+TS Sisreg
+Valor
+Ordem Observado
+(R$)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+12
+13
+14
+15
+17
+18
+19
+20
+21
+22
+24
+25
+26
+27
+28
+29
+32
+34
+35
+38
+39
+41
+42
+45
+48
+49
+50
+51
+52
+
+4,00
+9,00
+5,00
+7,20
+6,43
+6,75
+6,43
+8,10
+5,70
+6,07
+3,33
+4,50
+7,50
+9,00
+9,00
+9,00
+3,75
+11,25
+12,00
+9,00
+7,88
+15,43
+12,11
+13,70
+16,20
+7,06
+4,36
+6,00
+18,62
+24,23
+11,34
+13,50
+7,31
+2,81
+10,59
+14,06
+10,80
+10,38
+
+Valor
+Calculado
+(R$)
+3,09
+11,02
+6,05
+6,67
+6,05
+7,44
+8,67
+8,76
+5,41
+6,95
+4,31
+5,75
+5,42
+6,99
+8,34
+8,76
+3,42
+9,67
+8,50
+7,17
+12,46
+12,95
+14,11
+14,62
+15,23
+6,17
+6,22
+5,27
+14,11
+17,80
+8,65
+9,66
+10,30
+4,34
+13,21
+14,35
+12,61
+9,63
+
+Resíduo
+0,91
+-2,02
+-1,05
+0,53
+0,38
+-0,69
+-2,24
+-0,66
+0,29
+-0,88
+-0,98
+-1,25
+2,08
+2,01
+0,66
+0,24
+0,33
+1,58
+3,50
+1,83
+-4,58
+2,48
+-2,00
+-0,92
+0,97
+0,89
+-1,86
+0,73
+4,51
+6,43
+2,69
+3,84
+-2,99
+-1,53
+-2,62
+-0,29
+-1,81
+0,75
+
+Resíduo Resíduo Variação Variação Variação
+Relativo sobre DP Total Residual Explicada
+
+Cook
+
+22,80%
+-22,49%
+-21,00%
+7,32%
+5,85%
+-10,16%
+-34,81%
+-8,20%
+5,10%
+-14,57%
+-29,41%
+-27,68%
+27,79%
+22,39%
+7,34%
+2,67%
+8,81%
+14,05%
+29,19%
+20,30%
+-58,11%
+16,07%
+-16,55%
+-6,75%
+5,99%
+12,60%
+-42,75%
+12,10%
+24,22%
+26,53%
+23,76%
+28,47%
+-40,93%
+-54,51%
+-24,79%
+-2,04%
+-16,73%
+7,21%
+
+0,05
+0,08
+0,02
+0,00
+0,00
+0,00
+0,03
+0,02
+0,00
+0,00
+0,01
+0,01
+0,02
+0,03
+0,00
+0,00
+0,00
+0,01
+0,03
+0,03
+0,09
+0,01
+0,01
+0,00
+0,00
+0,01
+0,06
+0,01
+0,14
+0,19
+0,03
+0,06
+0,08
+0,54
+0,03
+0,00
+0,01
+0,00
+
+1,04
+-0,82
+-0,77
+0,31
+0,24
+-0,39
+-1,21
+-0,32
+0,21
+-0,55
+-1,04
+-0,99
+1,31
+1,02
+0,31
+0,11
+0,37
+0,61
+1,39
+0,92
+-1,85
+0,71
+-0,62
+-0,26
+0,25
+0,54
+-1,44
+0,52
+1,12
+1,24
+1,10
+1,35
+-1,39
+-1,76
+-0,89
+-0,08
+-0,62
+0,30
+
+3,54%
+0,00%
+2,31%
+0,52%
+1,00%
+0,78%
+1,00%
+0,16%
+1,60%
+1,28%
+4,51%
+2,89%
+0,38%
+0,00%
+0,00%
+0,00%
+3,89%
+0,55%
+1,03%
+0,00%
+0,23%
+5,10%
+1,11%
+2,66%
+6,43%
+0,60%
+3,06%
+1,34%
+11,65%
+29,64%
+0,60%
+2,43%
+0,47%
+5,34%
+0,26%
+3,10%
+0,34%
+0,18%
+
+0,45%
+2,20%
+0,59%
+0,15%
+0,08%
+0,25%
+2,69%
+0,24%
+0,05%
+0,42%
+0,51%
+0,83%
+2,33%
+2,18%
+0,23%
+0,03%
+0,06%
+1,34%
+6,59%
+1,79%
+11,25%
+3,30%
+2,16%
+0,46%
+0,51%
+0,42%
+1,86%
+0,28%
+10,91%
+22,17%
+3,90%
+7,92%
+4,80%
+1,26%
+3,70%
+0,04%
+1,75%
+0,30%
+
+4,54%
+-0,70%
+2,86%
+0,64%
+1,30%
+0,96%
+0,46%
+0,13%
+2,10%
+1,56%
+5,80%
+3,55%
+-0,26%
+-0,70%
+-0,07%
+0,00%
+5,12%
+0,30%
+-0,76%
+-0,57%
+-3,34%
+5,68%
+0,78%
+3,37%
+8,35%
+0,65%
+3,45%
+1,68%
+11,89%
+32,05%
+-0,46%
+0,65%
+-0,94%
+6,66%
+-0,86%
+4,09%
+-0,12%
+0,15%
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+REGISTRO FOTOGRÁFICO
+EREM FREI CAETANO DE MESSINA
+
+FRENTE
+
+LATERAL DIREITA
+
+FUNDOS
+
+ENTRADA
+
+ACESSO AO INTERIOR DA ESCOLA
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+
+VISTA INTERNA
+
+VISTA INTERNA
+
+VISTA INTERNA
+
+CIRCULAÇÃO
+
+SALA DE AULA
+
+SALA DE AULA
+
+SALA DE AULA
+
+SALA DE AULA
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+
+ANTIGO LABORATÓRIO DE CIÊNCIAS
+
+LABORATÓRIO DE INFORMÁTICA
+
+BIBLIOTECA
+
+BIBLIOTECA
+
+DIREÇÃO
+
+COORDENAÇÃO
+
+SECRETARIA
+
+SALA DOS PROFESSORES
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+
+AUDITÓRIO
+
+SALA DE AULA
+
+SALA DE AULA
+
+SALA DE AULA
+
+REFEITÓRIO
+
+COZINHA
+
+PÁTIO
+
+VISTA DAS SALAS DE AULA
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+__________________________________________________________________________________
+
+ESCADA DE ACESSO ENTRE NÍVEIS
+
+ACESSO A DIREÇÃO E COORDENAÇÃO
+
+BANHEIRO
+
+BANHEIRO
+
+__________________________________________________________________________________
+CONSULTEN – CONSULTORIA DE ENGENHARIA LTDA
+CNPJ Nº 00.269.914/0001-52
+CMC Nº 90.023.606-0
+Rua Venerável João Vieira Chagas, 174 – Mangabeiras – Maceió – Al - Cep: 57.037-310
+Fone/Fax: (82) 3235 2381 - E-mail: consulten@uol.com.br
+
+
