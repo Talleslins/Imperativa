@@ -95,6 +95,9 @@ int main(void){
     int contexto_ponto_de_referencia = 0;               int flag_ponto_de_referencia_encontrado = 0;
     int contexto_limitacao_administrativa = 0;        int flag_limitacao_administrativa_encontrada = 0;
 
+    int ignorar_leitura = 0; // 0 = LENDO, 1 = IGNORANDO (usado pra pular sumário)
+
+
     char linha[1000];
     char linha_original[1000]; // Vamos guardar a original pq o C não suporta bem acentos
 
@@ -111,6 +114,24 @@ int main(void){
             linha[i] = tolower(linha[i]);
         }
 
+        if (ignorar_leitura == 0) {
+            // Se encontrar "sumário" ou "índice", ATIVA o modo ignorar
+            if (strstr2(linha, "sum#rio") || strstr(linha, "indice") || strstr2(linha, "#ndice")) {
+                ignorar_leitura = 1;
+                continue; // Pula para a próxima linha imediatamente
+            }
+        }
+
+        // 2. Se estamos ignorando (dentro do sumário ou indice), verificamos se acabou
+        if (ignorar_leitura == 1) {
+            // Se encontrar "página" ou "conclusão", DESATIVA o modo ignorar e volta a ler
+            if (strstr2(linha, "p#gina") || strstr2(linha, "conclus#o")) {
+                ignorar_leitura = 0;
+            } else {
+                // Se não achou a palavra para voltar, continua ignorando e pula a linha
+                continue; 
+            }
+        }
         // Procurando os gatilhos de contexto
 
         // 1. Gatilho de Localização
