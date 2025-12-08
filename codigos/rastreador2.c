@@ -26,10 +26,31 @@ Mecanismo que pule o sumário/índice (se houver)
 
 
 
-
+#include <stdlib.h>
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
+
+void remove_char(char *str, char alvo) {
+    int escrita = 0;
+    int leitura = 0;
+
+
+    while (str[leitura] != '\0') {
+
+        if (str[leitura] != alvo) {
+
+            str[escrita] = str[leitura];
+            escrita++;
+        }
+
+        leitura++;
+    }
+
+
+    str[escrita] = '\0';
+}
+
 
 // 1. DEFINIÇÃO DA STRUCT (o que ele vai procurar)
 typedef struct {
@@ -52,6 +73,7 @@ typedef struct {
     char confrontante_lateral_esquerda[200];
     char ponto_de_referencia[200];
     char limitacao_administrativa[200];
+    char valor_area_construida[100];
     // No futuro, você pode adicionar facilmente:
     // char proprietario[200];
     // char dado_que_quiser[200];
@@ -94,6 +116,7 @@ int main(void){
     int contexto_confrontante_lateral_esquerda = 0;    int flag_confrontante_lateral_esquerda_encontrado = 0;
     int contexto_ponto_de_referencia = 0;               int flag_ponto_de_referencia_encontrado = 0;
     int contexto_limitacao_administrativa = 0;        int flag_limitacao_administrativa_encontrada = 0;
+    int contexto_valor_area_construida = 0;         int flag_valor_area_construida_encontrado = 0;
 
     char linha[1000];
     char linha_original[1000]; // Vamos guardar a original pq o C não suporta bem acentos
@@ -179,6 +202,12 @@ int main(void){
         if (strstr(linha, "ponto de refer") != NULL) {
             contexto_ponto_de_referencia = 1;
         }
+
+        if (strstr2(linha, "edifica#es")) {
+           
+            contexto_valor_area_construida = 1;
+        }
+
 
         // Agora, dentro de cada contexto, vamos buscar as informações específicas
 
@@ -307,7 +336,25 @@ int main(void){
                 flag_ponto_de_referencia_encontrado = 1;
             }
         }
+        if (contexto_valor_area_construida == 1 && flag_valor_area_construida_encontrado == 0){
+            if (((isdigit(linha[0]) && isdigit(linha[1])) ||(isdigit(linha[3]) && isdigit(linha[4]))) && ((strstr(linha, ".") != NULL) || (strstr(linha, ",") != NULL)
+         )) {
+                char linha_temp[100];
+                strcpy(linha_temp, linha);
+                remove_char(linha_temp, '.');
+                remove_char(linha_temp, ',');
 
+                float valor = atof(linha_temp);
+                valor = valor / 100; // Porque tirou a vírgula
+
+
+                if (valor >= 100000) { // Pra garantir que não é um número qualquer
+                    strcpy(laudo.valor_area_construida, linha_original);
+                    contexto_valor_area_construida = 0;
+                    flag_area_construida_encontrada = 1;
+                }
+            }
+        }
     }
     fclose(arquivo);
 
@@ -329,6 +376,7 @@ int main(void){
     printf("CONFRONTANTE LATERAL DIREITA: %s\n", laudo.confrontante_lateral_direita);
     printf("CONFRONTANTE FUNDO: %s\n", laudo.confrontante_fundo);
     printf("PONTO DE REFERÊNCIA: %s\n", laudo.ponto_de_referencia);
+    printf("VALOR ÁREA CONSTRUÍDA: %s\n", laudo.valor_area_construida);
     
     // Quando tiver pronto o programa vai salvar esses dados da struct em um arquivo txt
     // fprintf(novo_arquivo, "%s;%s;%s\n", laudo.endereco, laudo.coordenadas, laudo.valor_total);
