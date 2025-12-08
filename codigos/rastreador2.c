@@ -26,10 +26,10 @@ Mecanismo que pule o sumário/índice (se houver)
 
 
 
-
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
+#include <stdlib.h>
 
 // 1. DEFINIÇÃO DA STRUCT (o que ele vai procurar)
 typedef struct {
@@ -52,12 +52,15 @@ typedef struct {
     char confrontante_lateral_esquerda[200];
     char ponto_de_referencia[200];
     char limitacao_administrativa[200];
+    char valor_area_construida[100];
     // No futuro, você pode adicionar facilmente:
     // char proprietario[200];
     // char dado_que_quiser[200];
 } DadosLaudo;
 
 int strstr2(char *linha, char *termo_busca);
+void remove_char(char *str, char alvo);
+float valor11 = 0.0;
 
 int main(void){
 
@@ -78,8 +81,9 @@ int main(void){
     int contexto_localizacao = 0;                       int flag_localizacao_encontrada = 0;
     int contexto_coordenadas = 0;                       int flag_coordenadas_encontradas = 0;
     int contexto_valor = 0;                             int flag_valor_encontrado = 0;
-    
-    
+    int contexto_valor_do_terreno = 0;                  int flag_valor_do_terreno_encontrado = 0;
+    int contexto_valor_da_edificacao = 0;               int flag_valor_da_edificacao_encontrado = 0;
+    int contexto_valor_da_benfeitoria = 0;              int flag_valor_da_benfeitoria_encontrado = 0;
     int contexto_area_terreno = 0;                      int flag_area_terreno_encontrada = 0;
     int contexto_area_construida = 0;                   int flag_area_construida_encontrada = 0;
     int contexto_conservacao = 0;                       int flag_conservacao_encontrada = 0;
@@ -88,12 +92,15 @@ int main(void){
     int contexto_data_laudo = 0;                        int flag_data_laudo_encontrada = 0;
     int contexto_numero_laudo = 0;                      int flag_numero_laudo_encontrado = 0;
     int contexto_confrontantes = 0;                     int flag_confrontantes_encontrados = 0;
-    int contexto_confrontante_frente = 0;              int flag_confrontante_frente_encontrado = 0;
-    int contexto_confrontante_fundo = 0;               int flag_confrontante_fundo_encontrado = 0;
-    int contexto_confrontante_lateral_direita = 0;     int flag_confrontante_lateral_direita_encontrado = 0;
-    int contexto_confrontante_lateral_esquerda = 0;    int flag_confrontante_lateral_esquerda_encontrado = 0;
+    int contexto_confrontante_frente = 0;               int flag_confrontante_frente_encontrado = 0;
+    int contexto_confrontante_fundo = 0;                int flag_confrontante_fundo_encontrado = 0;
+    int contexto_confrontante_lateral_direita = 0;      int flag_confrontante_lateral_direita_encontrado = 0;
+    int contexto_confrontante_lateral_esquerda = 0;     int flag_confrontante_lateral_esquerda_encontrado = 0;
     int contexto_ponto_de_referencia = 0;               int flag_ponto_de_referencia_encontrado = 0;
-    int contexto_limitacao_administrativa = 0;        int flag_limitacao_administrativa_encontrada = 0;
+    int contexto_limitacao_administrativa = 0;          int flag_limitacao_administrativa_encontrada = 0;
+    int contexto_valor_area_construida = 0;             int flag_valor_area_construida_encontrado = 0;
+
+    int ignorar_leitura = 0; // 0 = LENDO, 1 = IGNORANDO (usado pra pular sumário)
 
     char linha[1000];
     char linha_original[1000]; // Vamos guardar a original pq o C não suporta bem acentos
@@ -109,6 +116,25 @@ int main(void){
         int length = strlen(linha);
         for (int i = 0; i < length; i++) {
             linha[i] = tolower(linha[i]);
+        }
+
+        if (ignorar_leitura == 0) {
+            // Se encontrar "sumário" ou "índice", ATIVA o modo ignorar
+            if (strstr2(linha, "sum#rio") || strstr(linha, "indice") || strstr2(linha, "#ndice")) {
+                ignorar_leitura = 1;
+                continue; // Pula para a próxima linha imediatamente
+            }
+        }
+
+        // 2. Se estamos ignorando (dentro do sumário ou indice), verificamos se acabou
+        if (ignorar_leitura == 1) {
+            // Se encontrar "página" ou "conclusão", DESATIVA o modo ignorar e volta a ler
+            if (strstr2(linha, "p#gina") || strstr2(linha, "conclus#o")) {
+                ignorar_leitura = 0;
+            } else {
+                // Se não achou a palavra para voltar, continua ignorando e pula a linha
+                continue; 
+            }
         }
 
         // Procurando os gatilhos de contexto
@@ -149,7 +175,7 @@ int main(void){
             contexto_metodo_avaliacao = 1;
         }
 
-        if (strstr(linha, "data do laudo") != NULL || strstr(linha, "data da avalia") != NULL || strstr(linha, "data da vistoria") != NULL) {
+        if (strstr(linha, "data do laudo") != NULL || strstr(linha, "data da avalia") != NULL || strstr(linha, "data da vistoria") != NULL || strstr(linha, "data da realiza") != NULL) {
             contexto_data_laudo = 1;
         }
 
@@ -178,6 +204,23 @@ int main(void){
 
         if (strstr(linha, "ponto de refer") != NULL) {
             contexto_ponto_de_referencia = 1;
+        }
+        
+        if (strstr(linha, "valor do terreno") != NULL) {
+            contexto_valor_do_terreno = 1;
+        }
+
+        if (strstr(linha, "limita") != NULL || strstr(linha, "restri") != NULL) {
+            contexto_limitacao_administrativa = 1;
+        }
+
+        if (strstr(linha, "valor total das benfeitorias") != NULL) {
+            contexto_valor_da_benfeitoria = 1;
+        }
+
+        if (strstr2(linha, "edifica#es")) {
+           
+            contexto_valor_area_construida = 1;
         }
 
         // Agora, dentro de cada contexto, vamos buscar as informações específicas
@@ -208,18 +251,37 @@ int main(void){
         }
 
         if (contexto_area_terreno == 1 && flag_area_terreno_encontrada == 0) {
-            if (strstr(linha, "m") != NULL && (isdigit(linha[0]) || isdigit(linha[1]))) {// Verifica se tem "m" e se começa com número
+            if (strstr2(linha, "m#") ) {// Verifica se tem "m" e se começa com número
                 strcpy(laudo.area_terreno, linha_original);
+                char linha_temp[100];
+                strcpy(linha_temp, linha);
+                remove_char(linha_temp, '.');
+                remove_char(linha_temp, ',');
+
+                valor11 = atof(linha_temp);
+                valor11 = valor11 / 100; // Porque tirou a vírgula
+
                 contexto_area_terreno = 0;
                 flag_area_terreno_encontrada = 1;
             }
         }
 
         if (contexto_area_construida == 1 && flag_area_construida_encontrada == 0) {
-            if (strstr(linha, "m") != NULL && (isdigit(linha[0]) || isdigit(linha[1]))){
+            if (strstr2(linha, "m#") ){
+
+                char linha_temp[100];
+                strcpy(linha_temp, linha);
+                remove_char(linha_temp, '.');
+                remove_char(linha_temp, ',');
+
+                float valor = atof(linha_temp);
+                valor = valor / 100; // Porque tirou a vírgula
+
+                if (valor != valor11) { // A área construída não pode ser igual que a área do terreno
                 strcpy(laudo.area_construida, linha_original);
                 contexto_area_construida = 0;
                 flag_area_construida_encontrada = 1;
+                }
             }
         }
 
@@ -308,6 +370,72 @@ int main(void){
             }
         }
 
+        if (contexto_limitacao_administrativa == 1 && flag_limitacao_administrativa_encontrada == 0) {
+            if (strstr(linha, "lei") != NULL || strstr(linha, "decreto") != NULL || strstr(linha, "portaria") != NULL) {
+                strcpy(laudo.limitacao_administrativa, linha_original);
+                contexto_limitacao_administrativa = 0;
+                flag_limitacao_administrativa_encontrada = 1;
+            }
+        }
+
+        if (contexto_valor_do_terreno == 1 && flag_valor_do_terreno_encontrado == 0) {
+            if (((isdigit(linha[0]) && isdigit(linha[1])) || (isdigit(linha[3]) && isdigit(linha[4])) ) && (strstr(linha, ".") != NULL || strstr(linha, ",") != NULL)
+         ) {
+                char linha_temp[100];
+                strcpy(linha_temp, linha);
+                remove_char(linha_temp, '.');
+                remove_char(linha_temp, ',');
+
+                float valor = atof(linha_temp);
+                valor = valor / 100; // Porque tirou a vírgula
+
+
+                if (valor >= 80000) { // Pra garantir que não é um número qualquer
+                    strcpy(laudo.valor_do_terreno, linha_original);
+                    contexto_valor_do_terreno = 0;
+                    flag_valor_do_terreno_encontrado = 1;
+                }
+            }
+        }
+            if (contexto_valor_da_benfeitoria == 1 && flag_valor_da_benfeitoria_encontrado == 0) {
+            if (( (isdigit(linha[0]) ) || (isdigit(linha[3])) ) && (strstr(linha, ".") != NULL || strstr(linha, ",") != NULL)
+         ) {
+                char linha_temp[100];
+                strcpy(linha_temp, linha);
+                remove_char(linha_temp, '.');
+                remove_char(linha_temp, ',');
+
+                float valor = atof(linha_temp);
+                valor = valor / 100; // Porque tirou a vírgula
+                if (valor >= 5000 && valor <= 100000) { // Pra garantir que não é um número qualquer
+                    strcpy(laudo.valor_benfeitorias, linha_original);
+                    contexto_valor_da_benfeitoria = 0;
+                    flag_valor_da_benfeitoria_encontrado = 1;
+                }
+    
+            }
+
+        }
+
+        if (contexto_valor_area_construida == 1 && flag_valor_area_construida_encontrado == 0){
+            if (((isdigit(linha[0]) && isdigit(linha[1])) ||(isdigit(linha[3]) && isdigit(linha[4]))) && ((strstr(linha, ".") != NULL) || (strstr(linha, ",") != NULL)
+         )) {
+                char linha_temp[100];
+                strcpy(linha_temp, linha);
+                remove_char(linha_temp, '.');
+                remove_char(linha_temp, ',');
+
+                float valor = atof(linha_temp);
+                valor = valor / 100; // Porque tirou a vírgula
+
+
+                if (valor >= 100000) { // Pra garantir que não é um número qualquer
+                    strcpy(laudo.valor_area_construida, linha_original);
+                    contexto_valor_area_construida = 0;
+                    flag_area_construida_encontrada = 1;
+                }
+            }
+        }
     }
     fclose(arquivo);
 
@@ -329,6 +457,10 @@ int main(void){
     printf("CONFRONTANTE LATERAL DIREITA: %s\n", laudo.confrontante_lateral_direita);
     printf("CONFRONTANTE FUNDO: %s\n", laudo.confrontante_fundo);
     printf("PONTO DE REFERÊNCIA: %s\n", laudo.ponto_de_referencia);
+    printf("LIMITAÇÃO ADMINISTRATIVA: %s\n", laudo.limitacao_administrativa);
+    printf("VALOR DO TERRENO: %s\n", laudo.valor_do_terreno);
+    printf("VALOR DAS BENFEITORIAS: %s\n", laudo.valor_benfeitorias);
+    printf("VALOR DA ÁREA CONSTRUÍDA: %s\n", laudo.valor_area_construida);
     
     // Quando tiver pronto o programa vai salvar esses dados da struct em um arquivo txt
     // fprintf(novo_arquivo, "%s;%s;%s\n", laudo.endereco, laudo.coordenadas, laudo.valor_total);
@@ -342,37 +474,57 @@ int strstr2(char *linha, char *termo_busca) {
     char *separador = strchr(termo_busca, '#');
 
     if (separador == NULL) {
-        // Busca normal
+        
         return (strstr(linha, termo_busca) != NULL);
     } 
     else {
-        // --- MODO COMPOSTO ---
+        
         int tam_parte1 = separador - termo_busca;
         
         char parte1[50];
         char parte2[50];
 
-        // Copia e fecha a string parte 1
+        
         strncpy(parte1, termo_busca, tam_parte1);
         parte1[tam_parte1] = '\0';
 
-        // Copia a parte 2 (pula o #)
+        
         strcpy(parte2, separador + 1);
 
-        // 1. Acha a primeira parte
+        
         char *ptr_inicio = strstr(linha, parte1);
 
         if (ptr_inicio == NULL) {
             return 0; 
         }
 
-        // 2. Acha a segunda parte
-        // O PULO DO GATO: ptr_inicio + tam_parte1
-        // Isso faz o ponteiro pular a palavra "crit" e começar a buscar
-        // EXATAMENTE no lixo, garantindo que não pegue nada repetido pra trás.
+        
         if (strstr(ptr_inicio + tam_parte1, parte2) != NULL) {
             return 1; 
         }
     }
     return 0;
+}
+
+
+
+// Função que remove TODAS as ocorrências de um caractere
+void remove_char(char *str, char alvo) {
+    int escrita = 0;
+    int leitura = 0;
+
+    
+    while (str[leitura] != '\0') {
+        
+        if (str[leitura] != alvo) {
+           
+            str[escrita] = str[leitura];
+            escrita++;
+        }
+        
+        leitura++;
+    }
+    
+    
+    str[escrita] = '\0';
 }
