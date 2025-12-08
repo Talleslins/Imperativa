@@ -1,4 +1,0 @@
-Tst de novo
-ola mundo
-Teste no vs code 
-testando modificar no vs code e dar commit no git
