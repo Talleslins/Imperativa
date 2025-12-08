@@ -15,6 +15,18 @@ Fica claro oq é endereço e oq são coordenadas. Então o programa faz isso aut
 Assim que ele encontra uma palavra-chave, ele ativa um "contexto" que diz "agora vem o endereço" ou "agora vem as coordenadas". E aí ele procura a linha que condiz com o que ele tá procurando.
 */
 
+/* Falta implementar:
+
+
+Limitação administrativa
+
+
+Valor do terreno
+Valor da área construída
+Valor da construção nova (acho que é o mesmo que valor de benfeitorias)
+
+Mecanismo que pule o sumário/índice (se houver)
+*/
 
 
 
@@ -38,6 +50,11 @@ typedef struct {
     char metodo_avaliacao[200];
     char data_laudo[50];
     char numero_laudo[50];
+    char confrontante_frente[200];
+    char confrontante_fundo[200];
+    char confrontante_lateral_direita[200];
+    char confrontante_lateral_esquerda[200];
+    char ponto_de_referencia[200];
     // No futuro, você pode adicionar facilmente:
     // char proprietario[200];
     // char dado_que_quiser[200];
@@ -57,7 +74,7 @@ int main(void){
 
     DadosLaudo laudo;
 
-    // Inicializa a struct com strings vazias
+    // Inicializa a struct com 0
     memset(&laudo, 0, sizeof(DadosLaudo));
 
     // Flags de contexto                                // Flags só pra dizer que encontrou e ñ precisa procurar mais
@@ -74,6 +91,12 @@ int main(void){
     int contexto_metodo_avaliacao = 0;                  int flag_metodo_avaliacao_encontrado = 0;
     int contexto_data_laudo = 0;                        int flag_data_laudo_encontrada = 0;
     int contexto_numero_laudo = 0;                      int flag_numero_laudo_encontrado = 0;
+    int contexto_confrontantes = 0;                     int flag_confrontantes_encontrados = 0;
+    int contexto_confrontante_frente = 0;              int flag_confrontante_frente_encontrado = 0;
+    int contexto_confrontante_fundo = 0;               int flag_confrontante_fundo_encontrado = 0;
+    int contexto_confrontante_lateral_direita = 0;     int flag_confrontante_lateral_direita_encontrado = 0;
+    int contexto_confrontante_lateral_esquerda = 0;    int flag_confrontante_lateral_esquerda_encontrado = 0;
+    int contexto_ponto_de_referencia = 0;               int flag_ponto_de_referencia_encontrado = 0;
 
     char linha[1000];
     char linha_original[1000]; // Vamos guardar a original pq o C não suporta bem acentos
@@ -156,6 +179,29 @@ int main(void){
 
         if (strstr(linha, "mero do laudo") != NULL || strstr(linha, "nº") != NULL) {
             contexto_numero_laudo = 1;
+        }
+
+        if (strstr(linha, "confrontantes") != NULL) {
+            contexto_confrontantes = 1;
+        }
+
+        if (contexto_confrontantes == 1) {
+            if (strstr(linha, "frente") != NULL) {
+                contexto_confrontante_frente = 1;
+            }
+            if (strstr(linha, "fundo") != NULL) {
+                contexto_confrontante_fundo = 1;
+            }
+            if (strstr(linha, "lateral direita") != NULL || strstr(linha, "lado direito") != NULL || strstr(linha, "l/d") != NULL) {
+                contexto_confrontante_lateral_direita = 1;
+            }
+            if (strstr(linha, "lateral esquerda") != NULL || strstr(linha, "lado esquerdo") != NULL || strstr(linha, "l/e") != NULL) {
+                contexto_confrontante_lateral_esquerda = 1;
+            }
+        }
+
+        if (strstr(linha, "ponto de refer") != NULL) {
+            contexto_ponto_de_referencia = 1;
         }
 
         // Agora, dentro de cada contexto, vamos buscar as informações específicas
@@ -250,12 +296,57 @@ int main(void){
             }
         }
 
+        if (contexto_confrontante_frente == 1 && flag_confrontante_frente_encontrado == 0) {
+            if (strstr(linha, "av.") != NULL || strstr(linha, "avenida") != NULL || strstr(linha, "rua") != NULL || strstr(linha, "travessa") != NULL || strstr(linha, "sec.") || strstr(linha, "rodovia") != NULL || strstr2(linha, "im#ve") || strstr(linha, "arrimo") != NULL) {
+                strcpy(laudo.confrontante_frente, linha_original);
+                contexto_confrontante_frente = 0;
+                flag_confrontante_frente_encontrado = 1;
+                continue;
+            }
+            
+        }
+
+        if (contexto_confrontante_fundo == 1 && flag_confrontante_fundo_encontrado == 0) {
+            if (strstr(linha, "av.") != NULL || strstr(linha, "avenida") != NULL || strstr(linha, "rua") != NULL || strstr(linha, "travessa") != NULL || strstr(linha, "sec.") || strstr(linha, "rodovia") != NULL || strstr2(linha, "im#ve")|| strstr(linha, "arrimo") != NULL) {
+                strcpy(laudo.confrontante_fundo, linha_original);
+                contexto_confrontante_fundo = 0;
+                flag_confrontante_fundo_encontrado = 1;
+                continue;
+            }
+        }
+
+        if (contexto_confrontante_lateral_esquerda == 1 && flag_confrontante_lateral_esquerda_encontrado == 0) {
+            if (strstr(linha, "av.") != NULL || strstr(linha, "avenida") != NULL || strstr(linha, "rua") != NULL || strstr(linha, "travessa") != NULL || strstr(linha, "sec.") != NULL || strstr(linha, "rodovia") != NULL || strstr2(linha, "im#ve") || strstr(linha, "arrimo") != NULL) {
+                strcpy(laudo.confrontante_lateral_esquerda, linha_original);
+                contexto_confrontante_lateral_esquerda = 0;
+                flag_confrontante_lateral_esquerda_encontrado = 1;
+                continue;
+            }
+        }
+
+        if (contexto_confrontante_lateral_direita == 1 && flag_confrontante_lateral_direita_encontrado == 0) {
+            if (strstr(linha, "av.") != NULL || strstr(linha, "avenida") != NULL || strstr(linha, "rua") != NULL || strstr(linha, "travessa") != NULL || strstr(linha, "sec.") != NULL || strstr(linha, "rodovia") != NULL || strstr2(linha, "im#ve") || strstr(linha, "arrimo") != NULL) {
+                strcpy(laudo.confrontante_lateral_direita, linha_original);
+                contexto_confrontante_lateral_direita = 0;
+                flag_confrontante_lateral_direita_encontrado = 1;
+                continue;
+            }
+        }
+
+        if (contexto_ponto_de_referencia == 1 && flag_ponto_de_referencia_encontrado == 0) {
+             if (strstr(linha, "av.") != NULL || strstr(linha, "avenida") != NULL || strstr(linha, "rua") != NULL || strstr(linha, "travessa") != NULL || strstr(linha, "sec.") != NULL || strstr(linha, "rodovia") != NULL || strstr2(linha, "im#ve") || strstr(linha, "arrimo") != NULL) {
+                strcpy(laudo.ponto_de_referencia, linha_original);
+                contexto_ponto_de_referencia = 0;
+                flag_ponto_de_referencia_encontrado = 1;
+            }
+        }
+
     }
     fclose(arquivo);
 
     // printando pra ver se tá pegando os dados certos
-    
-    printf("=== RELATÓRIO EXTRAÍDO ===\n");
+
+    printf("=== DADOS EXTRAÍDOS DO LAUDO ===\n");
     printf("ENDEREÇO..: %s\n", laudo.endereco);
     printf("COORDENADAS: %s\n", laudo.coordenadas);
     printf("VALOR.....: %s\n", laudo.valor_total);
@@ -266,6 +357,11 @@ int main(void){
     printf("MÉTODO DE AVALIAÇÃO: %s\n", laudo.metodo_avaliacao);
     printf("DATA DO LAUDO: %s\n", laudo.data_laudo);
     printf("NÚMERO DO LAUDO: %s\n", laudo.numero_laudo);
+    printf("CONFRONTANTE FRENTE: %s\n", laudo.confrontante_frente);
+    printf("CONFRONTANTE LATERAL ESQUERDA: %s\n", laudo.confrontante_lateral_esquerda);
+    printf("CONFRONTANTE LATERAL DIREITA: %s\n", laudo.confrontante_lateral_direita);
+    printf("CONFRONTANTE FUNDO: %s\n", laudo.confrontante_fundo);
+    printf("PONTO DE REFERÊNCIA: %s\n", laudo.ponto_de_referencia);
     
     // Quando tiver pronto o programa vai salvar esses dados da struct em um arquivo txt
     // fprintf(novo_arquivo, "%s;%s;%s\n", laudo.endereco, laudo.coordenadas, laudo.valor_total);
@@ -273,6 +369,8 @@ int main(void){
     return 0;
 }
 
+
+// substitui a função strstr para permitir buscas compostas com #, quando usar essa função não colocar o comparador != NULL
 int strstr2(char *linha, char *termo_busca) {
     char *separador = strchr(termo_busca, '#');
 
