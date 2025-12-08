@@ -17,10 +17,6 @@ Assim que ele encontra uma palavra-chave, ele ativa um "contexto" que diz "agora
 
 /* Falta implementar:
 
-
-Limitação administrativa
-
-
 Valor do terreno
 Valor da área construída
 Valor da construção nova (acho que é o mesmo que valor de benfeitorias)
@@ -55,6 +51,7 @@ typedef struct {
     char confrontante_lateral_direita[200];
     char confrontante_lateral_esquerda[200];
     char ponto_de_referencia[200];
+    char limitacao_administrativa[200];
     // No futuro, você pode adicionar facilmente:
     // char proprietario[200];
     // char dado_que_quiser[200];
@@ -81,9 +78,8 @@ int main(void){
     int contexto_localizacao = 0;                       int flag_localizacao_encontrada = 0;
     int contexto_coordenadas = 0;                       int flag_coordenadas_encontradas = 0;
     int contexto_valor = 0;                             int flag_valor_encontrado = 0;
-    int contexto_valor_terreno = 0;                     int flag_valor_terreno_encontrado = 0;          int counter_valor_terreno = 0; // Pra pular o primeiro "Cálculo do valor do terreno"
-    int contexto_valor_edificacao = 0;                  int flag_valor_construcao_edificacao = 0;       int counter_valor_edificacao = 0; // Pra pular o primeiro "Cálculo do valor da edificação"
-    int contexto_valor_benfeitorias = 0;                int flag_valor_benfeitorias_encontrado = 0;     int counter_valor_benfeitorias = 0; 
+    
+    
     int contexto_area_terreno = 0;                      int flag_area_terreno_encontrada = 0;
     int contexto_area_construida = 0;                   int flag_area_construida_encontrada = 0;
     int contexto_conservacao = 0;                       int flag_conservacao_encontrada = 0;
@@ -97,6 +93,7 @@ int main(void){
     int contexto_confrontante_lateral_direita = 0;     int flag_confrontante_lateral_direita_encontrado = 0;
     int contexto_confrontante_lateral_esquerda = 0;    int flag_confrontante_lateral_esquerda_encontrado = 0;
     int contexto_ponto_de_referencia = 0;               int flag_ponto_de_referencia_encontrado = 0;
+    int contexto_limitacao_administrativa = 0;        int flag_limitacao_administrativa_encontrada = 0;
 
     char linha[1000];
     char linha_original[1000]; // Vamos guardar a original pq o C não suporta bem acentos
@@ -130,27 +127,6 @@ int main(void){
         
         if (strstr(linha, "resultado da") != NULL) {
             contexto_valor = 1;
-        }
-
-        if (strstr(linha, "lculo do valor do terreno") != NULL || strstr(linha, "lculo valor do terreno") != NULL) {
-            counter_valor_terreno++;
-            if (counter_valor_terreno > 1) {
-                contexto_valor_terreno = 1;
-            }
-        }
-
-        if (strstr(linha, "lculo do valor da edifica") != NULL || strstr(linha, "lculo valor da edifica") != NULL) {
-            counter_valor_edificacao++;
-            if (counter_valor_edificacao > 1) {
-                contexto_valor_edificacao = 1;
-            }
-        }
-
-        if (strstr(linha, "lculo do valor das benfeitorias") != NULL || strstr(linha, "lculo valor das benfeitorias") != NULL || strstr(linha, "lculo do valor da benfeitoria") != NULL || strstr(linha, "lculo valor da benfeitoria") != NULL || strstr(linha, "lculo das benfeitorias") != NULL || strstr(linha, "lculo da benfeitoria") != NULL) {
-            counter_valor_benfeitorias++;
-            if (counter_valor_benfeitorias > 1) {
-                contexto_valor_benfeitorias = 1;
-            }
         }
 
         if (strstr(linha, "rea do terreno") != NULL) {
@@ -230,15 +206,6 @@ int main(void){
                 flag_valor_encontrado = 1;
             }
         }
-
-        if (contexto_valor_terreno == 1 && flag_valor_terreno_encontrado == 0) {
-            if (strstr(linha, "r$") != NULL) {
-                strcpy(laudo.valor_do_terreno, linha_original);
-                contexto_valor_terreno = 0;
-                flag_valor_terreno_encontrado = 1;
-            }
-        }
-    
 
         if (contexto_area_terreno == 1 && flag_area_terreno_encontrada == 0) {
             if (strstr(linha, "m") != NULL && (isdigit(linha[0]) || isdigit(linha[1]))) {// Verifica se tem "m" e se começa com número
