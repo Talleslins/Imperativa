@@ -32,6 +32,27 @@ Mecanismo que pule o sumário/índice (se houver)
 #include <stdlib.h>
 #include <dirent.h> 
 
+void remove_char(char *str, char alvo) {
+    int escrita = 0;
+    int leitura = 0;
+
+
+    while (str[leitura] != '\0') {
+
+        if (str[leitura] != alvo) {
+
+            str[escrita] = str[leitura];
+            escrita++;
+        }
+
+        leitura++;
+    }
+
+
+    str[escrita] = '\0';
+}
+
+
 // 1. DEFINIÇÃO DA STRUCT (o que ele vai procurar)
 typedef struct {
     char endereco[300];
@@ -248,6 +269,12 @@ int main(void){
            
             contexto_valor_area_construida = 1;
         }
+
+        if (strstr2(linha, "edifica#es")) {
+           
+            contexto_valor_area_construida = 1;
+        }
+
 
         // Agora, dentro de cada contexto, vamos buscar as informações específicas
 
