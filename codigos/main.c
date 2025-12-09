@@ -6,7 +6,7 @@
 #include "funcoes.h"
 #include "xlsxwriter.h"
 
-void main(void)
+int main(void)
 {
     conversor();
     DadosLaudo laudo = rastreador();
