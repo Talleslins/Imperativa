@@ -59,7 +59,7 @@ static void run_external_tool(const char *input_path, AppWidgets *widgets) {
     widgets->planilha_path = output; 
 
     
-    const char *argv[] = { "./gerador", input_path, output, NULL };
+    const char *argv[] = { "./meu_app.exe", input_path, output, NULL };
 
     GError *error = NULL;
     
