@@ -30,6 +30,7 @@ Mecanismo que pule o sumário/índice (se houver)
 #include <string.h>
 #include <ctype.h>
 #include <stdlib.h>
+#include <dirent.h> 
 
 // 1. DEFINIÇÃO DA STRUCT (o que ele vai procurar)
 typedef struct {
@@ -62,10 +63,35 @@ int strstr2(char *linha, char *termo_busca);
 void remove_char(char *str, char alvo);
 float valor11 = 0.0;
 
+char* achararquivotxt()
+{ 
+    
+    static char nome_arquivo_txt[255];
+    char *caminho = ".";//o "." significa para procurar na path atual
+    DIR *d = opendir(caminho);//abrindo a pasta 
+    struct dirent *entrada;
+    // o laço abaixo procura o arquivo na pasta pelo tamanho minimo e pelo final .txt
+    while ((entrada = readdir(d))!=NULL){
+        char *nome_txt = entrada->d_name;
+        size_t len = strlen(nome_txt);  // extraindo tamanho 
+
+        if(len>4 && strcmp(nome_txt+len-4,".txt")==0)// condição de escolha 
+        {
+            strcpy(nome_arquivo_txt,nome_txt);//copia a string escolhida na variavel 
+            break;
+        }
+        
+    }
+    closedir(d);//fecha a pasta
+    
+    return nome_arquivo_txt;
+}
+
 int main(void){
 
     FILE *arquivo;
-    arquivo = fopen("temp_saida1.txt", "r");
+    char *txt = achararquivotxt();
+    arquivo = fopen(txt, "r");
 
     if (arquivo == NULL) {
         printf("Erro ao abrir o arquivo.\n");
