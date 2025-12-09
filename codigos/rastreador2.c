@@ -30,7 +30,8 @@ Mecanismo que pule o sumário/índice (se houver)
 #include <string.h>
 #include <ctype.h>
 #include <stdlib.h>
-#include <dirent.h> 
+#include <dirent.h>
+#include "funcoes.h"
 
 void remove_char(char *str, char alvo) {
     int escrita = 0;
@@ -53,62 +54,12 @@ void remove_char(char *str, char alvo) {
 }
 
 
-// 1. DEFINIÇÃO DA STRUCT (o que ele vai procurar)
-typedef struct {
-    char endereco[300];
-    char coordenadas[100];
-    char valor_total[100];
-    char valor_do_terreno[100];
-    char valor_da_edificacao[100];
-    char valor_benfeitorias[100];
-    char area_terreno[100];
-    char area_construida[100];
-    char estado_conservacao[100];
-    char criterio_avaliacao[200];
-    char metodo_avaliacao[200];
-    char data_laudo[50];
-    char numero_laudo[50];
-    char confrontante_frente[200];
-    char confrontante_fundo[200];
-    char confrontante_lateral_direita[200];
-    char confrontante_lateral_esquerda[200];
-    char ponto_de_referencia[200];
-    char limitacao_administrativa[200];
-    char valor_area_construida[100];
-    // No futuro, você pode adicionar facilmente:
-    // char proprietario[200];
-    // char dado_que_quiser[200];
-} DadosLaudo;
-
 int strstr2(char *linha, char *termo_busca);
 void remove_char(char *str, char alvo);
 float valor11 = 0.0;
 
-char* achararquivotxt()
-{ 
-    
-    static char nome_arquivo_txt[255];
-    char *caminho = ".";//o "." significa para procurar na path atual
-    DIR *d = opendir(caminho);//abrindo a pasta 
-    struct dirent *entrada;
-    // o laço abaixo procura o arquivo na pasta pelo tamanho minimo e pelo final .txt
-    while ((entrada = readdir(d))!=NULL){
-        char *nome_txt = entrada->d_name;
-        size_t len = strlen(nome_txt);  // extraindo tamanho 
 
-        if(len>4 && strcmp(nome_txt+len-4,".txt")==0)// condição de escolha 
-        {
-            strcpy(nome_arquivo_txt,nome_txt);//copia a string escolhida na variavel 
-            break;
-        }
-        
-    }
-    closedir(d);//fecha a pasta
-    
-    return nome_arquivo_txt;
-}
-
-int main(void){
+DadosLaudo rastreador(){
 
     FILE *arquivo;
     char *txt = achararquivotxt();
@@ -116,7 +67,7 @@ int main(void){
 
     if (arquivo == NULL) {
         printf("Erro ao abrir o arquivo.\n");
-        return 1;
+    
     }
 
     DadosLaudo laudo;
@@ -492,33 +443,8 @@ int main(void){
     }
     fclose(arquivo);
 
-    // printando pra ver se tá pegando os dados certos
-
-    printf("=== DADOS EXTRAÍDOS DO LAUDO ===\n");
-    printf("ENDEREÇO..: %s\n", laudo.endereco);
-    printf("COORDENADAS: %s\n", laudo.coordenadas);
-    printf("VALOR.....: %s\n", laudo.valor_total);
-    printf("ÁREA TERRENO..: %s\n", laudo.area_terreno);
-    printf("ÁREA CONSTRUÍDA: %s\n", laudo.area_construida);
-    printf("ESTADO DE CONSERVAÇÃO: %s\n", laudo.estado_conservacao);
-    printf("CRITÉRIO DE AVALIAÇÃO: %s\n", laudo.criterio_avaliacao);
-    printf("MÉTODO DE AVALIAÇÃO: %s\n", laudo.metodo_avaliacao);
-    printf("DATA DO LAUDO: %s\n", laudo.data_laudo);
-    printf("NÚMERO DO LAUDO: %s\n", laudo.numero_laudo);
-    printf("CONFRONTANTE FRENTE: %s\n", laudo.confrontante_frente);
-    printf("CONFRONTANTE LATERAL ESQUERDA: %s\n", laudo.confrontante_lateral_esquerda);
-    printf("CONFRONTANTE LATERAL DIREITA: %s\n", laudo.confrontante_lateral_direita);
-    printf("CONFRONTANTE FUNDO: %s\n", laudo.confrontante_fundo);
-    printf("PONTO DE REFERÊNCIA: %s\n", laudo.ponto_de_referencia);
-    printf("LIMITAÇÃO ADMINISTRATIVA: %s\n", laudo.limitacao_administrativa);
-    printf("VALOR DO TERRENO: %s\n", laudo.valor_do_terreno);
-    printf("VALOR DAS BENFEITORIAS: %s\n", laudo.valor_benfeitorias);
-    printf("VALOR DA ÁREA CONSTRUÍDA: %s\n", laudo.valor_area_construida);
     
-    // Quando tiver pronto o programa vai salvar esses dados da struct em um arquivo txt
-    // fprintf(novo_arquivo, "%s;%s;%s\n", laudo.endereco, laudo.coordenadas, laudo.valor_total);
-
-    return 0;
+    return laudo;
 }
 
 

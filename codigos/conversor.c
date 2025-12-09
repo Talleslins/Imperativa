@@ -7,7 +7,7 @@
  
 #define NOME_TXT_TEMPORARIO "temp_saida1.txt"
 
-int main() {
+int conversor() {
     char nomearquivo[256]; 
     strcpy(nomearquivo, achararquivo());
     char *pdf_entrada = nomearquivo; // PDF que queremos ler
