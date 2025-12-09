@@ -1,6 +1,6 @@
 #include <gtk/gtk.h>
 #include <gio/gio.h>
-
+#include <stdio.h>
 
 typedef struct {
     GtkWidget *window;
@@ -8,6 +8,7 @@ typedef struct {
     GtkWidget *spinner;
     GtkWidget *btn_open;
     char *planilha_path; 
+    char *arquivo_temp_path;
 } AppWidgets;
 
 
@@ -45,9 +46,25 @@ static void on_process_finished(GObject *source_object, GAsyncResult *result, gp
         g_clear_error(&error);
     }
 
+    if (widgets->arquivo_temp_path) {
+        g_print("Tentando apagar arquivo temporário: %s\n", widgets->arquivo_temp_path);
+        
+        if (remove(widgets->arquivo_temp_path) == 0) {
+            g_print("Arquivo temporário removido com sucesso.\n");
+        } else {
+            g_print("Falha ao remover arquivo temporário.\n");
+        }
+
+        
+        g_free(widgets->arquivo_temp_path);
+        widgets->arquivo_temp_path = NULL;
+    }
    
+
     gtk_spinner_stop(GTK_SPINNER(widgets->spinner));
 }
+   
+ 
 
 
 static void run_external_tool(const char *input_path, AppWidgets *widgets) {
