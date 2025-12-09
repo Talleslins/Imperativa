@@ -33,25 +33,6 @@ Mecanismo que pule o sumário/índice (se houver)
 #include <dirent.h>
 #include "funcoes.h"
 
-void remove_char(char *str, char alvo) {
-    int escrita = 0;
-    int leitura = 0;
-
-
-    while (str[leitura] != '\0') {
-
-        if (str[leitura] != alvo) {
-
-            str[escrita] = str[leitura];
-            escrita++;
-        }
-
-        leitura++;
-    }
-
-
-    str[escrita] = '\0';
-}
 
 
 int strstr2(char *linha, char *termo_busca);
