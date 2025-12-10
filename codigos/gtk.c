@@ -97,25 +97,43 @@ static void run_external_tool(const char *input_path, AppWidgets *widgets) {
     
     char *output = g_strdup_printf("Laudo_Extraido.xlsx");
     
+    // Limpa caminhos antigos da memória, se houver
     if (widgets->planilha_path) g_free(widgets->planilha_path);
     widgets->planilha_path = output; 
 
     if (widgets->arquivo_temp_path) g_free(widgets->arquivo_temp_path); 
     widgets->arquivo_temp_path = g_strdup(input_path);
     
-   
+    // Obtém o caminho do executável
     char *caminho_executavel = obter_caminho_completo_meu_app();
     
-    g_print("Tentando executar: %s\n", caminho_executavel); 
+    // -------------------------------------------------------------
+    // BLOCO DE DIAGNÓSTICO: Verifica se o arquivo existe fisicamente
+    // -------------------------------------------------------------
+    if (caminho_executavel == NULL || !g_file_test(caminho_executavel, G_FILE_TEST_EXISTS)) {
+        char *msg_erro = g_strdup_printf("ARQUIVO SUMIU:\nO Windows diz que o arquivo não existe aqui:\n%s", 
+                                         caminho_executavel ? caminho_executavel : "Caminho Nulo");
+        
+        // Mostra na tela do usuário
+        gtk_label_set_text(GTK_LABEL(widgets->lbl_status), msg_erro);
+        g_print("%s\n", msg_erro); // Log
+        
+        if (caminho_executavel) g_free(caminho_executavel);
+        if (msg_erro) g_free(msg_erro);
+        return; // PARA AQUI se não achar o arquivo
+    }
+    // -------------------------------------------------------------
+
+    g_print("Arquivo validado no disco! Tentando executar: %s\n", caminho_executavel); 
 
     const char *argv[] = { caminho_executavel, input_path, output, NULL };
    
-
     GError *error = NULL;
     
+    // Tenta executar
     GSubprocess *subprocess = g_subprocess_newv(argv, G_SUBPROCESS_FLAGS_NONE, &error);
 
-    
+    // Libera a string do caminho pois o subprocesso já copiou o que precisava
     g_free(caminho_executavel); 
 
     if (subprocess) {
@@ -126,16 +144,16 @@ static void run_external_tool(const char *input_path, AppWidgets *widgets) {
         g_subprocess_wait_async(subprocess, NULL, on_process_finished, widgets);
         g_object_unref(subprocess);
     } else {
-       
-        char *msg_erro_real = g_strdup_printf("Erro: %s", error->message);
+        // Se falhar aqui, não é caminho, é permissão ou DLL faltando
+        char *msg_erro_real = g_strdup_printf("Falha no Sistema: %s", error->message);
         gtk_label_set_text(GTK_LABEL(widgets->lbl_status), msg_erro_real);
-        g_free(msg_erro_real);
         
-        g_print("Falha ao iniciar executável: %s\n", error->message); // Mantém no log se houver
+        g_print("Erro crítico ao criar processo: %s\n", error->message);
+        
+        g_free(msg_erro_real);
         g_clear_error(&error);
     }
 }
-
 #define PASTA_DESTINO "." 
 
 static void on_file_selected(GObject *source_object, GAsyncResult *result, gpointer user_data) {
