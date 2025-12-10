@@ -70,11 +70,13 @@ static void on_process_finished(GObject *source_object, GAsyncResult *result, gp
 static void run_external_tool(const char *input_path, AppWidgets *widgets) {
     
    
-    char *output = g_strdup_printf("%s_resultado.csv", input_path);
+    char *output = g_strdup_printf("Laudo_Extraido.xlsx");
     
     if (widgets->planilha_path) g_free(widgets->planilha_path);
     widgets->planilha_path = output; 
 
+    if (widgets->arquivo_temp_path) g_free(widgets->arquivo_temp_path); 
+    widgets->arquivo_temp_path = g_strdup(input_path);
     
     const char *argv[] = { "./meu_app.exe", input_path, output, NULL };
 
