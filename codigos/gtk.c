@@ -1,6 +1,10 @@
+#include <direct.h>
 #include <gtk/gtk.h>
 #include <gio/gio.h>
 #include <stdio.h>
+#ifdef G_OS_WIN32
+#include <windows.h>
+#endif
 
 typedef struct {
     GtkWidget *window;
@@ -200,6 +204,16 @@ static void activate(GtkApplication *app, gpointer user_data) {
 }
 
 int main(int argc, char **argv) {
+   
+    #ifdef G_OS_WIN32
+    char path[MAX_PATH];
+    if (GetModuleFileNameA(NULL, path, MAX_PATH) > 0) {
+        char *dir = g_path_get_dirname(path);
+        _chdir(dir); 
+        g_free(dir);
+    }
+    #endif
+
     GtkApplication *app = gtk_application_new("com.exemplo.planilha", 0);
     g_signal_connect(app, "activate", G_CALLBACK(activate), NULL);
     int status = g_application_run(G_APPLICATION(app), argc, argv);
