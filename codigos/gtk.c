@@ -15,6 +15,38 @@ typedef struct {
     char *arquivo_temp_path;
 } AppWidgets;
 
+static char *obter_caminho_completo_meu_app() {
+    char *caminho_base = NULL;
+
+#ifdef G_OS_WIN32
+   
+    char buffer[MAX_PATH];
+    if (GetModuleFileNameA(NULL, buffer, MAX_PATH) > 0) {
+       
+        char *dir = g_path_get_dirname(buffer);
+       
+        caminho_base = g_build_filename(dir, "meu_app.exe", NULL);
+        g_free(dir);
+    }
+#else
+   
+
+    char *exe_link = g_file_read_link("/proc/self/exe", NULL);
+    if (exe_link) {
+        char *dir = g_path_get_dirname(exe_link);
+        caminho_base = g_build_filename(dir, "meu_app.exe", NULL); // sem .exe no linux normalmente
+        g_free(dir);
+        g_free(exe_link);
+    } else {
+        // Se falhar, tenta o diretório atual
+        char *cwd = g_get_current_dir();
+        caminho_base = g_build_filename(cwd, "meu_app.exe", NULL);
+        g_free(cwd);
+    }
+#endif
+
+    return caminho_base;
+}
 
 static void on_open_clicked(GtkButton *button, gpointer user_data) {
     AppWidgets *widgets = (AppWidgets *)user_data;
@@ -73,7 +105,6 @@ static void on_process_finished(GObject *source_object, GAsyncResult *result, gp
 
 static void run_external_tool(const char *input_path, AppWidgets *widgets) {
     
-   
     char *output = g_strdup_printf("Laudo_Extraido.xlsx");
     
     if (widgets->planilha_path) g_free(widgets->planilha_path);
@@ -82,20 +113,26 @@ static void run_external_tool(const char *input_path, AppWidgets *widgets) {
     if (widgets->arquivo_temp_path) g_free(widgets->arquivo_temp_path); 
     widgets->arquivo_temp_path = g_strdup(input_path);
     
-    const char *argv[] = { "./meu_app.exe", input_path, output, NULL };
+   
+    char *caminho_executavel = obter_caminho_completo_meu_app();
+    
+    g_print("Tentando executar: %s\n", caminho_executavel); 
+
+    const char *argv[] = { caminho_executavel, input_path, output, NULL };
+   
 
     GError *error = NULL;
     
-    
     GSubprocess *subprocess = g_subprocess_newv(argv, G_SUBPROCESS_FLAGS_NONE, &error);
 
+    
+    g_free(caminho_executavel); 
+
     if (subprocess) {
-        
         gtk_label_set_text(GTK_LABEL(widgets->lbl_status), "Processando... Aguarde.");
         gtk_spinner_start(GTK_SPINNER(widgets->spinner));
         gtk_widget_set_visible(widgets->btn_open, FALSE);
 
-        
         g_subprocess_wait_async(subprocess, NULL, on_process_finished, widgets);
         g_object_unref(subprocess);
     } else {
@@ -205,14 +242,6 @@ static void activate(GtkApplication *app, gpointer user_data) {
 
 int main(int argc, char **argv) {
    
-    #ifdef G_OS_WIN32
-    char path[MAX_PATH];
-    if (GetModuleFileNameA(NULL, path, MAX_PATH) > 0) {
-        char *dir = g_path_get_dirname(path);
-        _chdir(dir); 
-        g_free(dir);
-    }
-    #endif
 
     GtkApplication *app = gtk_application_new("com.exemplo.planilha", 0);
     g_signal_connect(app, "activate", G_CALLBACK(activate), NULL);
