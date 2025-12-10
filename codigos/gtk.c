@@ -11,6 +11,7 @@ typedef struct {
     GtkWidget *btn_open;
     char *planilha_path; 
     char *arquivo_temp_path;
+    char *caminho_base;
 } AppWidgets;
 
 static char *obter_caminho_completo_meu_app() {
@@ -23,7 +24,7 @@ static char *obter_caminho_completo_meu_app() {
        
         char *dir = g_path_get_dirname(buffer);
        
-        caminho_base = g_build_filename(dir, "meu_app.exe", NULL);
+        caminho_base = g_build_filename(dir, "meu_app", NULL);
         g_free(dir);
     }
 
