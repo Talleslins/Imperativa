@@ -2,9 +2,7 @@
 #include <gtk/gtk.h>
 #include <gio/gio.h>
 #include <stdio.h>
-#ifdef G_OS_WIN32
 #include <windows.h>
-#endif
 
 typedef struct {
     GtkWidget *window;
@@ -28,22 +26,6 @@ static char *obter_caminho_completo_meu_app() {
         caminho_base = g_build_filename(dir, "meu_app.exe", NULL);
         g_free(dir);
     }
-
-   
-
-    char *exe_link = g_file_read_link("/proc/self/exe", NULL);
-    if (exe_link) {
-        char *dir = g_path_get_dirname(exe_link);
-        caminho_base = g_build_filename(dir, "meu_app.exe", NULL); // sem .exe no linux normalmente
-        g_free(dir);
-        g_free(exe_link);
-    } else {
-        // Se falhar, tenta o diretório atual
-        char *cwd = g_get_current_dir();
-        caminho_base = g_build_filename(cwd, "meu_app.exe", NULL);
-        g_free(cwd);
-    }
-
 
     return caminho_base;
 }
