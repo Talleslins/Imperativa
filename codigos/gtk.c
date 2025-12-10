@@ -15,22 +15,29 @@ typedef struct {
 } AppWidgets;
 
 static char *obter_caminho_completo_meu_app() {
-    char *caminho_base = NULL;
+    wchar_t buffer[MAX_PATH];
+    char *caminho_utf8 = NULL;
+    char *caminho_final = NULL;
 
-
-   
-    char buffer[MAX_PATH];
-    if (GetModuleFileNameA(NULL, buffer, MAX_PATH) > 0) {
+    
+    if (GetModuleFileNameW(NULL, buffer, MAX_PATH) > 0) {
+        
        
-        char *dir = g_path_get_dirname(buffer);
-       
-        caminho_base = g_build_filename(dir, "meu_app", NULL);
-        g_free(dir);
+        caminho_utf8 = g_utf16_to_utf8(buffer, -1, NULL, NULL, NULL);
+        
+        if (caminho_utf8) {
+            char *dir = g_path_get_dirname(caminho_utf8);
+            
+           
+            caminho_final = g_build_filename(dir, "meu_app.exe", NULL);
+            
+            g_free(dir);
+            g_free(caminho_utf8);
+        }
     }
 
-    return caminho_base;
+    return caminho_final;
 }
-
 static void on_open_clicked(GtkButton *button, gpointer user_data) {
     AppWidgets *widgets = (AppWidgets *)user_data;
     
@@ -119,8 +126,12 @@ static void run_external_tool(const char *input_path, AppWidgets *widgets) {
         g_subprocess_wait_async(subprocess, NULL, on_process_finished, widgets);
         g_object_unref(subprocess);
     } else {
-        g_print("Falha ao iniciar executável: %s\n", error->message);
-        gtk_label_set_text(GTK_LABEL(widgets->lbl_status), "Erro: Executável não encontrado.");
+       
+        char *msg_erro_real = g_strdup_printf("Erro: %s", error->message);
+        gtk_label_set_text(GTK_LABEL(widgets->lbl_status), msg_erro_real);
+        g_free(msg_erro_real);
+        
+        g_print("Falha ao iniciar executável: %s\n", error->message); // Mantém no log se houver
         g_clear_error(&error);
     }
 }
