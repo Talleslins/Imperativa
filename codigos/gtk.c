@@ -18,7 +18,7 @@ typedef struct {
 static char *obter_caminho_completo_meu_app() {
     char *caminho_base = NULL;
 
-#ifdef G_OS_WIN32
+
    
     char buffer[MAX_PATH];
     if (GetModuleFileNameA(NULL, buffer, MAX_PATH) > 0) {
@@ -28,7 +28,7 @@ static char *obter_caminho_completo_meu_app() {
         caminho_base = g_build_filename(dir, "meu_app.exe", NULL);
         g_free(dir);
     }
-#else
+
    
 
     char *exe_link = g_file_read_link("/proc/self/exe", NULL);
@@ -43,7 +43,7 @@ static char *obter_caminho_completo_meu_app() {
         caminho_base = g_build_filename(cwd, "meu_app.exe", NULL);
         g_free(cwd);
     }
-#endif
+
 
     return caminho_base;
 }
