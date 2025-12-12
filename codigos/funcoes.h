@@ -26,8 +26,7 @@ typedef struct {
     // char dado_que_quiser[200];
 } DadosLaudo;
 
-char* achararquivo(); // usada em conversor.c serve pra achar o arquivo pdf na pasta
 char * achararquivotxt(); // usada em rastreador.c serve pra achar o arquivo txt na pasta
-int conversor(); // usada para converter o pdf em txt
+int conversor(const char *caminho_pdf_recebido); // usada para converter o pdf em txt
 DadosLaudo rastreador(); // usada para rastrear os dados no txt e guardar na struct
 

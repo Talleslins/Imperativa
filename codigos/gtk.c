@@ -156,59 +156,58 @@ static void run_external_tool(const char *input_path, AppWidgets *widgets) {
 }
 #define PASTA_DESTINO "." 
 
-static void on_file_selected(GObject *source_object, GAsyncResult *result, gpointer user_data) {
+static void on_files_selected(GObject *source_object, GAsyncResult *result, gpointer user_data) {
     GtkFileDialog *dialog = GTK_FILE_DIALOG(source_object);
-    GError *error = NULL;
-    
-    
-    GFile *file_origem = gtk_file_dialog_open_finish(dialog, result, &error);
     AppWidgets *widgets = (AppWidgets *)user_data;
+    GError *error = NULL;
 
-    if (file_origem) {
+    GListModel *files = gtk_file_dialog_open_multiple_finish(dialog, result, &error);
+
+    if (files) {
+        guint n_items = g_list_model_get_n_items(files);
         
-        char *basename = g_file_get_basename(file_origem);
+        GPtrArray *args = g_ptr_array_new();
         
-        
-        GFile *dir_destino = g_file_new_for_path(PASTA_DESTINO);
-        
-        
-        GFile *file_destino = g_file_get_child(dir_destino, basename);
-        
-        
-        if (g_file_copy(file_origem, file_destino, G_FILE_COPY_OVERWRITE, NULL, NULL, NULL, &error)) {
+        char *caminho_exec = obter_caminho_completo_meu_app();
+        g_ptr_array_add(args, caminho_exec); // argv[0]
+
+        // 2. Loop para adicionar todos os PDFs selecionados
+        for (guint i = 0; i < n_items; i++) {
+            GFile *file = G_FILE(g_list_model_get_item(files, i));
+            char *path = g_file_get_path(file);
             
-            
-            char *path_final = g_file_get_path(file_destino);
-            
-            g_print("Arquivo trazido para a raiz: %s\n", path_final);
-            
-            run_external_tool(path_final, widgets);
-            
-            g_free(path_final);
-            
-        } else {
-            
-            gtk_label_set_text(GTK_LABEL(widgets->lbl_status), "Erro ao trazer arquivo.");
-            g_print("Erro no copy: %s\n", error->message);
-            g_error_free(error);
+            if (path) {
+                g_ptr_array_add(args, path);
+            }
+            g_object_unref(file);
         }
+        
+        g_ptr_array_add(args, NULL);
 
-        
-        g_free(basename);
-        g_object_unref(dir_destino);
-        g_object_unref(file_destino);
-        g_object_unref(file_origem);
-    }
+        char **argv = (char **)args->pdata;
+
+        gtk_label_set_text(GTK_LABEL(widgets->lbl_status), "Processando lote de arquivos...");
+        gtk_spinner_start(GTK_SPINNER(widgets->spinner));
+
+        GSubprocess *subprocess = g_subprocess_newv((const char * const *)argv, G_SUBPROCESS_FLAGS_NONE, &error);
+
+        if (subprocess) {
+            g_subprocess_wait_async(subprocess, NULL, on_process_finished, widgets);
+            g_object_unref(subprocess);
+        } else {
+            g_print("Erro ao iniciar processo: %s\n", error->message);
+        }
+        g_object_unref(files);
+    } 
     else {
-        
-        if(error) g_error_free(error);
+        if (error) g_error_free(error);
     }
 }
 
 static void on_btn_select_clicked(GtkButton *btn, gpointer user_data) {
     AppWidgets *widgets = (AppWidgets *)user_data;
     GtkFileDialog *dialog = gtk_file_dialog_new();
-    gtk_file_dialog_open(dialog, GTK_WINDOW(widgets->window), NULL, on_file_selected, widgets);
+    gtk_file_dialog_open_mutiple(dialog, GTK_WINDOW(widgets->window), NULL, on_file_selected, widgets);
     g_object_unref(dialog);
 }
 
